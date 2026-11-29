@@ -8969,6 +8969,33 @@
 <https://github.com/john1hsu/communication-graph/id/hofstede-cultural-dimensions> <https://github.com/john1hsu/communication-graph/ontology#introducedIn> <https://github.com/john1hsu/communication-graph/id/cultures-consequences> .
 <https://github.com/john1hsu/communication-graph/id/hofstede-cultural-dimensions> <https://github.com/john1hsu/communication-graph/ontology#level> "intermediate" .
 <https://github.com/john1hsu/communication-graph/id/hofstede-cultural-dimensions> <https://github.com/john1hsu/communication-graph/ontology#supportedBy> <https://github.com/john1hsu/communication-graph/id/taras-kirkman-steel-2010> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://purl.org/dc/terms/created> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Field> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2000/01/rdf-schema#label> "Humanities" .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#altLabel> "humanistic disciplines" .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#altLabel> "liberal arts disciplines" .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#altLabel> "the humanities" .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#definition> "The branches of knowledge that study human beings and their culture through interpretation and criticism, chiefly languages and literatures, the arts, history and philosophy; rhetoric, the oldest systematic study of persuasive speech, grew up inside them." .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/communication-graph/id/scheme/foundations> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#prefLabel> "Humanities" .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/aristotles-rhetoric> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/communication-studies> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/empathy> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/linguistics> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/narrative-persuasion> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/rhetoric> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/sociolinguistics> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/humanities/s1> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/humanities/s2> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/humanities/s3> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/humanities/s4> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/humanities/s5> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <https://github.com/john1hsu/communication-graph/ontology#contrastsWith> <https://github.com/john1hsu/communication-graph/id/social-sciences> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <https://github.com/john1hsu/communication-graph/ontology#domain> "foundations" .
+<https://github.com/john1hsu/communication-graph/id/humanities> <https://github.com/john1hsu/communication-graph/ontology#evidenceStatus> "theoretical" .
+<https://github.com/john1hsu/communication-graph/id/humanities> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/foundations/humanities.md" .
+<https://github.com/john1hsu/communication-graph/id/humanities> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/cicero> .
+<https://github.com/john1hsu/communication-graph/id/humanities> <https://github.com/john1hsu/communication-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/communication-graph/id/humble-inquiry/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
 <https://github.com/john1hsu/communication-graph/id/humble-inquiry/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Did I ask at least one question I did not already know the answer to?" .
 <https://github.com/john1hsu/communication-graph/id/humble-inquiry/check/1> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/humble-inquiry> .
@@ -23679,6 +23706,36 @@
 <https://github.com/john1hsu/communication-graph/id/source/hofstede-cultural-dimensions/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
 <https://github.com/john1hsu/communication-graph/id/source/hofstede-cultural-dimensions/s6> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/communication-graph/id/source/hofstede-cultural-dimensions/s6> <https://schema.org/url> <https://www.tlu.ee/~sirvir/IKM/Leadership%20Dimensions/page_6.html> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s1> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s1> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s1> <http://purl.org/dc/terms/title> "Humanities" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s1> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "encyclopedia" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s1> <https://schema.org/url> <https://www.britannica.com/topic/humanities> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s2> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s2> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s2> <http://purl.org/dc/terms/title> "Studia humanitatis" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s2> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "encyclopedia" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s2> <https://schema.org/url> <https://www.britannica.com/topic/studia-humanitatis> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s3> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s3> <http://purl.org/dc/terms/publisher> "U.S. Government Publishing Office (govinfo), United States Code" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s3> <http://purl.org/dc/terms/title> "20 U.S.C. 952, Definitions (National Foundation on the Arts and the Humanities Act of 1965, Pub. L. 89-209)" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s3> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s3> <https://schema.org/url> <https://www.govinfo.gov/link/uscode/20/952> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s4> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s4> <http://purl.org/dc/terms/publisher> "National Endowment for the Humanities (U.S. federal agency)" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s4> <http://purl.org/dc/terms/title> "About the National Endowment for the Humanities" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s4> <https://schema.org/url> <https://www.neh.gov/about> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s5> <http://purl.org/dc/terms/date> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s5> <http://purl.org/dc/terms/publisher> "Zhang, Pang & Duan, BMC Medical Education 23, 925 (2023), doi:10.1186/s12909-023-04932-8 (PMC full text)" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s5> <http://purl.org/dc/terms/title> "Educational efficacy of medical humanities in empathy of medical students and healthcare professionals: a systematic review and meta-analysis" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s5> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/humanities/s5> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC10698992> .
 <https://github.com/john1hsu/communication-graph/id/source/humble-inquiry/s1> <http://purl.org/dc/terms/date> "2026-11-04"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/communication-graph/id/source/humble-inquiry/s1> <http://purl.org/dc/terms/publisher> "Edgar H. Schein, Berrett-Koehler Publishers, 2013 (MIT Press Bookstore listing)" .
 <https://github.com/john1hsu/communication-graph/id/source/humble-inquiry/s1> <http://purl.org/dc/terms/title> "Humble Inquiry: The Gentle Art of Asking Instead of Telling (publisher description)" .

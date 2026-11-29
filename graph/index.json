@@ -17270,6 +17270,74 @@
   ]
  },
  {
+  "id": "cm:humanities",
+  "title": "Humanities",
+  "aliases": [
+   "the humanities",
+   "humanistic disciplines",
+   "liberal arts disciplines"
+  ],
+  "type": "Field",
+  "domain": "foundations",
+  "level": "introductory",
+  "evidenceStatus": "theoretical",
+  "file": "articles/foundations/humanities.md",
+  "created": "2026-11-29",
+  "summary": "The branches of knowledge that study human beings and their culture through interpretation and criticism, chiefly languages and literatures, the arts, history and philosophy; rhetoric, the oldest systematic study of persuasive speech, grew up inside them.",
+  "edges": [
+   {
+    "predicate": "skos:related",
+    "object": "cm:rhetoric"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:aristotles-rhetoric"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:communication-studies"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:linguistics"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:sociolinguistics"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:narrative-persuasion"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:empathy"
+   },
+   {
+    "predicate": "cmo:contrastsWith",
+    "object": "cm:social-sciences",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:introducedBy",
+    "object": "cm:cicero",
+    "source": "s1",
+    "confidence": "medium"
+   }
+  ],
+  "selfCheck": [],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://www.britannica.com/topic/humanities",
+   "https://www.britannica.com/topic/studia-humanitatis",
+   "https://www.govinfo.gov/link/uscode/20/952",
+   "https://www.neh.gov/about",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698992"
+  ]
+ },
+ {
   "id": "cm:humble-inquiry",
   "title": "Humble inquiry",
   "aliases": [

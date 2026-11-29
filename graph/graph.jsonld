@@ -15115,6 +15115,75 @@
    ]
   },
   {
+   "@id": "cm:humanities",
+   "@type": "cmo:Field",
+   "cmo:contrastsWith": {
+    "@id": "cm:social-sciences"
+   },
+   "cmo:domain": "foundations",
+   "cmo:evidenceStatus": "theoretical",
+   "cmo:file": "articles/foundations/humanities.md",
+   "cmo:introducedBy": {
+    "@id": "cm:cicero"
+   },
+   "cmo:level": "introductory",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s5"
+    }
+   ],
+   "rdfs:label": "Humanities",
+   "skos:altLabel": [
+    "humanistic disciplines",
+    "liberal arts disciplines",
+    "the humanities"
+   ],
+   "skos:definition": "The branches of knowledge that study human beings and their culture through interpretation and criticism, chiefly languages and literatures, the arts, history and philosophy; rhetoric, the oldest systematic study of persuasive speech, grew up inside them.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/foundations"
+   },
+   "skos:prefLabel": "Humanities",
+   "skos:related": [
+    {
+     "@id": "cm:aristotles-rhetoric"
+    },
+    {
+     "@id": "cm:communication-studies"
+    },
+    {
+     "@id": "cm:empathy"
+    },
+    {
+     "@id": "cm:linguistics"
+    },
+    {
+     "@id": "cm:narrative-persuasion"
+    },
+    {
+     "@id": "cm:rhetoric"
+    },
+    {
+     "@id": "cm:sociolinguistics"
+    }
+   ]
+  },
+  {
    "@id": "cm:humble-inquiry",
    "@type": "cmo:Technique",
    "cmo:addresses": {
@@ -64360,6 +64429,76 @@
    "dcterms:title": "Leadership dimensions: criticism of Hofstede's model (course material)",
    "schema:url": {
     "@id": "https://www.tlu.ee/~sirvir/IKM/Leadership%20Dimensions/page_6.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Encyclopaedia Britannica",
+   "dcterms:title": "Humanities",
+   "schema:url": {
+    "@id": "https://www.britannica.com/topic/humanities"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "encyclopedia",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Encyclopaedia Britannica",
+   "dcterms:title": "Studia humanitatis",
+   "schema:url": {
+    "@id": "https://www.britannica.com/topic/studia-humanitatis"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "government",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "U.S. Government Publishing Office (govinfo), United States Code",
+   "dcterms:title": "20 U.S.C. 952, Definitions (National Foundation on the Arts and the Humanities Act of 1965, Pub. L. 89-209)",
+   "schema:url": {
+    "@id": "https://www.govinfo.gov/link/uscode/20/952"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "government",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "National Endowment for the Humanities (U.S. federal agency)",
+   "dcterms:title": "About the National Endowment for the Humanities",
+   "schema:url": {
+    "@id": "https://www.neh.gov/about"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/humanities/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-29"
+   },
+   "dcterms:publisher": "Zhang, Pang & Duan, BMC Medical Education 23, 925 (2023), doi:10.1186/s12909-023-04932-8 (PMC full text)",
+   "dcterms:title": "Educational efficacy of medical humanities in empathy of medical students and healthcare professionals: a systematic review and meta-analysis",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698992"
    }
   },
   {
