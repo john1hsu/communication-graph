@@ -32531,6 +32531,95 @@
    ]
   },
   {
+   "@id": "cm:tactical-empathy",
+   "@type": "cmo:Technique",
+   "cmo:appliedIn": {
+    "@id": "cm:negotiation"
+   },
+   "cmo:complements": {
+    "@id": "cm:mirroring"
+   },
+   "cmo:domain": "negotiation",
+   "cmo:evidenceStatus": "practitioner",
+   "cmo:example": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/example"
+   },
+   "cmo:file": "articles/negotiation/tactical-empathy.md",
+   "cmo:howTo": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto"
+   },
+   "cmo:introducedBy": {
+    "@id": "cm:chris-voss"
+   },
+   "cmo:introducedIn": {
+    "@id": "cm:never-split-the-difference"
+   },
+   "cmo:level": "intermediate",
+   "cmo:requires": {
+    "@id": "cm:active-listening"
+   },
+   "cmo:supportedBy": {
+    "@id": "cm:galinsky-maddux-gilin-white-2008"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s6"
+    }
+   ],
+   "rdfs:label": "Tactical empathy",
+   "skos:altLabel": [
+    "Voss's tactical empathy",
+    "strategic empathy in negotiation"
+   ],
+   "skos:broader": {
+    "@id": "cm:perspective-taking"
+   },
+   "skos:definition": "Deliberately showing a counterpart that you understand their situation, concerns and point of view - without necessarily agreeing or sharing their feelings - so they feel heard, trust you enough to talk openly, and become willing to help solve the problem with you.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/negotiation"
+   },
+   "skos:prefLabel": "Tactical empathy",
+   "skos:related": [
+    {
+     "@id": "cm:active-listening"
+    },
+    {
+     "@id": "cm:calibrated-questions"
+    },
+    {
+     "@id": "cm:empathy"
+    },
+    {
+     "@id": "cm:interests-vs-positions"
+    },
+    {
+     "@id": "cm:labeling-emotions"
+    },
+    {
+     "@id": "cm:rapport"
+    }
+   ]
+  },
+  {
    "@id": "cm:teach-back",
    "@type": "cmo:Technique",
    "cmo:addresses": {
@@ -79342,6 +79431,90 @@
    }
   },
   {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Joanna Watkins, eCampusOntario Pressbooks open textbook (CC BY-NC-SA 4.0)",
+   "dcterms:title": "5.3 Tactical Empathy, in A Guide to Effective Negotiations",
+   "schema:url": {
+    "@id": "https://ecampusontario.pressbooks.pub/effectivenegotiations/chapter/5-3-tactical-empathy/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Association for Psychological Science (press release on Galinsky, Maddux, Gilin and White, Psychological Science, 2008)",
+   "dcterms:title": "It Pays to Know Your Opponent: Success in Negotiations Improved by Perspective-Taking, But Limited by Empathy",
+   "schema:url": {
+    "@id": "https://www.psychologicalscience.org/news/releases/it-pays-to-know-your-opponent-success-in-negotiations-improved-by-perspective-taking-but-limited-by-empathy.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Vecchi, Van Hasselt and Romano, Aggression and Violent Behavior 10(5), 533-551 (2005), doi:10.1016/j.avb.2004.10.001 - NSUWorks record",
+   "dcterms:title": "Crisis (hostage) negotiation: Current strategies and issues in high-risk conflict resolution",
+   "schema:url": {
+    "@id": "https://nsuworks.nova.edu/cps_facarticles/1260"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "government",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "U.S. Department of Justice, Office of Justice Programs, NCJRS Virtual Library (NCJ 210585)",
+   "dcterms:title": "Crisis (hostage) negotiation: Current strategies and issues in high-risk conflict resolution (abstract)",
+   "schema:url": {
+    "@id": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/crisis-hostage-negotiation-current-strategies-and-issues-high-risk"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "Program on Negotiation at Harvard Law School",
+   "dcterms:title": "Perspective Taking and Empathy in Business Negotiations",
+   "schema:url": {
+    "@id": "https://www.pon.harvard.edu/daily/dealmaking-daily/to-better-understand-other-negotiators-consider-the-context-nb"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s6",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-11-30"
+   },
+   "dcterms:publisher": "van der Klok, Oostinga, Russell and Yansick, CREST Security Review 18, Centre for Research and Evidence on Security Threats (2024)",
+   "dcterms:title": "Accelerating Influence: Challenging the Linear Paradigm of Suicide Negotiation",
+   "schema:url": {
+    "@id": "https://www.crestresearch.ac.uk/comment/accelerating-influence-challenging-the-linear-paradigm-of-suicide-negotiation/"
+   }
+  },
+  {
    "@id": "https://github.com/john1hsu/communication-graph/id/source/teach-back/s1",
    "@type": "cmo:Source",
    "cmo:sourceType": "government",
@@ -83323,6 +83496,107 @@
    "@type": "schema:HowToStep",
    "schema:position": 7,
    "schema:text": "If the fear is severe or spills into everyday life, work through the ladder with a qualified therapist or a structured programme rather than alone."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/1",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:tactical-empathy"
+   },
+   "rdfs:label": "Could I state the other side's main pressure in a sentence they would agree with?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/2",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:tactical-empathy"
+   },
+   "rdfs:label": "Did I show I understood before I proposed, or did I jump straight to my ask?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/3",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:tactical-empathy"
+   },
+   "rdfs:label": "Have I kept understanding their view separate from agreeing to their position?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/4",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:tactical-empathy"
+   },
+   "rdfs:label": "Am I using this to solve the problem together, or am I faking concern to extract a concession?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/example",
+   "@type": "cmo:Rewrite",
+   "cmo:after": "Let me check I've got your side right: your team did the extra build in good faith, and you'll have to justify the hours to your finance lead. ... Is it a bad time to work out how we split this?",
+   "cmo:before": "The contract is clear - this was in scope, so we're not paying for it. Can you confirm you'll absorb the cost?",
+   "cmo:situation": "A project manager has to tell a vendor account lead that the client will not pay for a change request the vendor believes was in scope.",
+   "cmo:why": "The rewrite shows the vendor their pressure has been understood and offers a safe early \"no\" before any position is stated, which lowers defensiveness without conceding the contract point; the blunt version forces an immediate yes-or-fight choice."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto",
+   "@type": "schema:HowTo",
+   "schema:name": "Tactical empathy",
+   "schema:step": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/6"
+    }
+   ]
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/1",
+   "@type": "schema:HowToStep",
+   "schema:position": 1,
+   "schema:text": "Before the conversation, write down what you think the other side wants, fears and has to answer for to their own boss, so you walk in with a working read of their position rather than only your own."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/2",
+   "@type": "schema:HowToStep",
+   "schema:position": 2,
+   "schema:text": "Open by listening; let them lay out their view and repeat back their last few words when you want them to keep going."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/3",
+   "@type": "schema:HowToStep",
+   "schema:position": 3,
+   "schema:text": "Say out loud what you understand about their situation and its pressures, in their terms, before you put forward any proposal of your own."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/4",
+   "@type": "schema:HowToStep",
+   "schema:position": 4,
+   "schema:text": "Give them room to say no early - ask a question they can safely decline - instead of pushing for a quick yes."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/5",
+   "@type": "schema:HowToStep",
+   "schema:position": 5,
+   "schema:text": "Keep understanding separate from agreeing; acknowledge their constraint without conceding the point it is attached to."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/6",
+   "@type": "schema:HowToStep",
+   "schema:position": 6,
+   "schema:text": "Once they confirm you have it right, invite them into the problem by asking how they would make it work."
   },
   {
    "@id": "https://github.com/john1hsu/communication-graph/id/teach-back/check/1",

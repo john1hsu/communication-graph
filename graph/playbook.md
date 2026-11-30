@@ -2696,6 +2696,29 @@ Ask yourself:
 - Did the original deal leave obvious terms unexplored, or am I reopening for the sake of it?
 - Would I be comfortable if the other side made this same proposal to me?
 
+### [Tactical empathy](../articles/negotiation/tactical-empathy.md) — Technique
+
+1. Before the conversation, write down what you think the other side wants, fears and has to answer for to their own boss, so you walk in with a working read of their position rather than only your own.
+2. Open by listening; let them lay out their view and repeat back their last few words when you want them to keep going.
+3. Say out loud what you understand about their situation and its pressures, in their terms, before you put forward any proposal of your own.
+4. Give them room to say no early - ask a question they can safely decline - instead of pushing for a quick yes.
+5. Keep understanding separate from agreeing; acknowledge their constraint without conceding the point it is attached to.
+6. Once they confirm you have it right, invite them into the problem by asking how they would make it work.
+
+*A project manager has to tell a vendor account lead that the client will not pay for a change request the vendor believes was in scope.*
+
+| Before | After |
+|---|---|
+| The contract is clear - this was in scope, so we're not paying for it. Can you confirm you'll absorb the cost? | Let me check I've got your side right: your team did the extra build in good faith, and you'll have to justify the hours to your finance lead. ... Is it a bad time to work out how we split this? |
+
+**Why:** The rewrite shows the vendor their pressure has been understood and offers a safe early "no" before any position is stated, which lowers defensiveness without conceding the contract point; the blunt version forces an immediate yes-or-fight choice.
+
+Ask yourself:
+- Could I state the other side's main pressure in a sentence they would agree with?
+- Did I show I understood before I proposed, or did I jump straight to my ask?
+- Have I kept understanding their view separate from agreeing to their position?
+- Am I using this to solve the problem together, or am I faking concern to extract a concession?
+
 ## nonverbal-and-voice
 
 ### [Acoustic speech-analysis coaching](../articles/nonverbal-and-voice/acoustic-speech-analysis-coaching.md) — Technique

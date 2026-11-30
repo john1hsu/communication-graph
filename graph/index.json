@@ -37061,6 +37061,113 @@
   ]
  },
  {
+  "id": "cm:tactical-empathy",
+  "title": "Tactical empathy",
+  "aliases": [
+   "strategic empathy in negotiation",
+   "Voss's tactical empathy"
+  ],
+  "type": "Technique",
+  "domain": "negotiation",
+  "level": "intermediate",
+  "evidenceStatus": "practitioner",
+  "file": "articles/negotiation/tactical-empathy.md",
+  "created": "2026-11-30",
+  "summary": "Deliberately showing a counterpart that you understand their situation, concerns and point of view - without necessarily agreeing or sharing their feelings - so they feel heard, trust you enough to talk openly, and become willing to help solve the problem with you.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "cm:perspective-taking"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:labeling-emotions"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:empathy"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:calibrated-questions"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:interests-vs-positions"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:rapport"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:active-listening"
+   },
+   {
+    "predicate": "cmo:requires",
+    "object": "cm:active-listening"
+   },
+   {
+    "predicate": "cmo:introducedBy",
+    "object": "cm:chris-voss",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:introducedIn",
+    "object": "cm:never-split-the-difference",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:appliedIn",
+    "object": "cm:negotiation",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:complements",
+    "object": "cm:mirroring",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:supportedBy",
+    "object": "cm:galinsky-maddux-gilin-white-2008",
+    "source": "s2",
+    "confidence": "medium"
+   }
+  ],
+  "selfCheck": [
+   "Could I state the other side's main pressure in a sentence they would agree with?",
+   "Did I show I understood before I proposed, or did I jump straight to my ask?",
+   "Have I kept understanding their view separate from agreeing to their position?",
+   "Am I using this to solve the problem together, or am I faking concern to extract a concession?"
+  ],
+  "steps": [
+   "Before the conversation, write down what you think the other side wants, fears and has to answer for to their own boss, so you walk in with a working read of their position rather than only your own.",
+   "Open by listening; let them lay out their view and repeat back their last few words when you want them to keep going.",
+   "Say out loud what you understand about their situation and its pressures, in their terms, before you put forward any proposal of your own.",
+   "Give them room to say no early - ask a question they can safely decline - instead of pushing for a quick yes.",
+   "Keep understanding separate from agreeing; acknowledge their constraint without conceding the point it is attached to.",
+   "Once they confirm you have it right, invite them into the problem by asking how they would make it work."
+  ],
+  "example": {
+   "situation": "A project manager has to tell a vendor account lead that the client will not pay for a change request the vendor believes was in scope.",
+   "before": "The contract is clear - this was in scope, so we're not paying for it. Can you confirm you'll absorb the cost?",
+   "after": "Let me check I've got your side right: your team did the extra build in good faith, and you'll have to justify the hours to your finance lead. ... Is it a bad time to work out how we split this?",
+   "why": "The rewrite shows the vendor their pressure has been understood and offers a safe early \"no\" before any position is stated, which lowers defensiveness without conceding the contract point; the blunt version forces an immediate yes-or-fight choice."
+  },
+  "source_urls": [
+   "https://ecampusontario.pressbooks.pub/effectivenegotiations/chapter/5-3-tactical-empathy/",
+   "https://www.psychologicalscience.org/news/releases/it-pays-to-know-your-opponent-success-in-negotiations-improved-by-perspective-taking-but-limited-by-empathy.html",
+   "https://nsuworks.nova.edu/cps_facarticles/1260",
+   "https://www.ojp.gov/ncjrs/virtual-library/abstracts/crisis-hostage-negotiation-current-strategies-and-issues-high-risk",
+   "https://www.pon.harvard.edu/daily/dealmaking-daily/to-better-understand-other-negotiators-consider-the-context-nb",
+   "https://www.crestresearch.ac.uk/comment/accelerating-influence-challenging-the-linear-paradigm-of-suicide-negotiation/"
+  ]
+ },
+ {
   "id": "cm:teach-back",
   "title": "Teach-back",
   "aliases": [

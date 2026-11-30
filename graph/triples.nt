@@ -30096,6 +30096,42 @@
 <https://github.com/john1hsu/communication-graph/id/source/systematic-desensitization/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
 <https://github.com/john1hsu/communication-graph/id/source/systematic-desensitization/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
 <https://github.com/john1hsu/communication-graph/id/source/systematic-desensitization/s4> <https://schema.org/url> <https://digitalcommons.unl.edu/commstudiespapers/159> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s1> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s1> <http://purl.org/dc/terms/publisher> "Joanna Watkins, eCampusOntario Pressbooks open textbook (CC BY-NC-SA 4.0)" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s1> <http://purl.org/dc/terms/title> "5.3 Tactical Empathy, in A Guide to Effective Negotiations" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s1> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s1> <https://schema.org/url> <https://ecampusontario.pressbooks.pub/effectivenegotiations/chapter/5-3-tactical-empathy/> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s2> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s2> <http://purl.org/dc/terms/publisher> "Association for Psychological Science (press release on Galinsky, Maddux, Gilin and White, Psychological Science, 2008)" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s2> <http://purl.org/dc/terms/title> "It Pays to Know Your Opponent: Success in Negotiations Improved by Perspective-Taking, But Limited by Empathy" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s2> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s2> <https://schema.org/url> <https://www.psychologicalscience.org/news/releases/it-pays-to-know-your-opponent-success-in-negotiations-improved-by-perspective-taking-but-limited-by-empathy.html> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s3> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s3> <http://purl.org/dc/terms/publisher> "Vecchi, Van Hasselt and Romano, Aggression and Violent Behavior 10(5), 533-551 (2005), doi:10.1016/j.avb.2004.10.001 - NSUWorks record" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s3> <http://purl.org/dc/terms/title> "Crisis (hostage) negotiation: Current strategies and issues in high-risk conflict resolution" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s3> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s3> <https://schema.org/url> <https://nsuworks.nova.edu/cps_facarticles/1260> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s4> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s4> <http://purl.org/dc/terms/publisher> "U.S. Department of Justice, Office of Justice Programs, NCJRS Virtual Library (NCJ 210585)" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s4> <http://purl.org/dc/terms/title> "Crisis (hostage) negotiation: Current strategies and issues in high-risk conflict resolution (abstract)" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s4> <https://schema.org/url> <https://www.ojp.gov/ncjrs/virtual-library/abstracts/crisis-hostage-negotiation-current-strategies-and-issues-high-risk> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s5> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s5> <http://purl.org/dc/terms/publisher> "Program on Negotiation at Harvard Law School" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s5> <http://purl.org/dc/terms/title> "Perspective Taking and Empathy in Business Negotiations" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s5> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s5> <https://schema.org/url> <https://www.pon.harvard.edu/daily/dealmaking-daily/to-better-understand-other-negotiators-consider-the-context-nb> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s6> <http://purl.org/dc/terms/date> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s6> <http://purl.org/dc/terms/publisher> "van der Klok, Oostinga, Russell and Yansick, CREST Security Review 18, Centre for Research and Evidence on Security Threats (2024)" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s6> <http://purl.org/dc/terms/title> "Accelerating Influence: Challenging the Linear Paradigm of Suicide Negotiation" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s6> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s6> <https://schema.org/url> <https://www.crestresearch.ac.uk/comment/accelerating-influence-challenging-the-linear-paradigm-of-suicide-negotiation/> .
 <https://github.com/john1hsu/communication-graph/id/source/teach-back/s1> <http://purl.org/dc/terms/date> "2026-11-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/communication-graph/id/source/teach-back/s1> <http://purl.org/dc/terms/publisher> "U.S. Agency for Healthcare Research and Quality (AHRQ)" .
 <https://github.com/john1hsu/communication-graph/id/source/teach-back/s1> <http://purl.org/dc/terms/title> "Tool: Teach-Back (TeamSTEPPS curriculum)" .
@@ -32167,6 +32203,82 @@
 <https://github.com/john1hsu/communication-graph/id/systematic-desensitization> <https://github.com/john1hsu/communication-graph/ontology#level> "intermediate" .
 <https://github.com/john1hsu/communication-graph/id/systematic-desensitization> <https://github.com/john1hsu/communication-graph/ontology#supportedBy> <https://github.com/john1hsu/communication-graph/id/ebrahimi-et-al-2019> .
 <https://github.com/john1hsu/communication-graph/id/systematic-desensitization> <https://github.com/john1hsu/communication-graph/ontology#supportedBy> <https://github.com/john1hsu/communication-graph/id/mcwilliam-beattie-callow-2025> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Could I state the other side's main pressure in a sentence they would agree with?" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/1> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/tactical-empathy> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "Did I show I understood before I proposed, or did I jump straight to my ask?" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/2> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/tactical-empathy> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Have I kept understanding their view separate from agreeing to their position?" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/3> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/tactical-empathy> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "Am I using this to solve the problem together, or am I faking concern to extract a concession?" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/check/4> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/tactical-empathy> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/example> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Rewrite> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/example> <https://github.com/john1hsu/communication-graph/ontology#after> "Let me check I've got your side right: your team did the extra build in good faith, and you'll have to justify the hours to your finance lead. ... Is it a bad time to work out how we split this?" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/example> <https://github.com/john1hsu/communication-graph/ontology#before> "The contract is clear - this was in scope, so we're not paying for it. Can you confirm you'll absorb the cost?" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/example> <https://github.com/john1hsu/communication-graph/ontology#situation> "A project manager has to tell a vendor account lead that the client will not pay for a change request the vendor believes was in scope." .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/example> <https://github.com/john1hsu/communication-graph/ontology#why> "The rewrite shows the vendor their pressure has been understood and offers a safe early \"no\" before any position is stated, which lowers defensiveness without conceding the contract point; the blunt version forces an immediate yes-or-fight choice." .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/1> <https://schema.org/position> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/1> <https://schema.org/text> "Before the conversation, write down what you think the other side wants, fears and has to answer for to their own boss, so you walk in with a working read of their position rather than only your own." .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/2> <https://schema.org/position> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/2> <https://schema.org/text> "Open by listening; let them lay out their view and repeat back their last few words when you want them to keep going." .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/3> <https://schema.org/position> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/3> <https://schema.org/text> "Say out loud what you understand about their situation and its pressures, in their terms, before you put forward any proposal of your own." .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/4> <https://schema.org/position> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/4> <https://schema.org/text> "Give them room to say no early - ask a question they can safely decline - instead of pushing for a quick yes." .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/5> <https://schema.org/position> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/5> <https://schema.org/text> "Keep understanding separate from agreeing; acknowledge their constraint without conceding the point it is attached to." .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/6> <https://schema.org/position> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/6> <https://schema.org/text> "Once they confirm you have it right, invite them into the problem by asking how they would make it work." .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowTo> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto> <https://schema.org/name> "Tactical empathy" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/1> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/2> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/3> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/4> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/5> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto/6> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://purl.org/dc/terms/created> "2026-11-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Technique> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2000/01/rdf-schema#label> "Tactical empathy" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#altLabel> "Voss's tactical empathy" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#altLabel> "strategic empathy in negotiation" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/communication-graph/id/perspective-taking> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#definition> "Deliberately showing a counterpart that you understand their situation, concerns and point of view - without necessarily agreeing or sharing their feelings - so they feel heard, trust you enough to talk openly, and become willing to help solve the problem with you." .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/communication-graph/id/scheme/negotiation> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Tactical empathy" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/active-listening> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/calibrated-questions> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/empathy> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/interests-vs-positions> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/labeling-emotions> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/rapport> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s1> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s2> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s3> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s4> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s5> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/tactical-empathy/s6> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#appliedIn> <https://github.com/john1hsu/communication-graph/id/negotiation> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#complements> <https://github.com/john1hsu/communication-graph/id/mirroring> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#domain> "negotiation" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#evidenceStatus> "practitioner" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#example> <https://github.com/john1hsu/communication-graph/id/tactical-empathy/example> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/negotiation/tactical-empathy.md" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#howTo> <https://github.com/john1hsu/communication-graph/id/tactical-empathy/howto> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/chris-voss> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#introducedIn> <https://github.com/john1hsu/communication-graph/id/never-split-the-difference> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#requires> <https://github.com/john1hsu/communication-graph/id/active-listening> .
+<https://github.com/john1hsu/communication-graph/id/tactical-empathy> <https://github.com/john1hsu/communication-graph/ontology#supportedBy> <https://github.com/john1hsu/communication-graph/id/galinsky-maddux-gilin-white-2008> .
 <https://github.com/john1hsu/communication-graph/id/teach-back/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
 <https://github.com/john1hsu/communication-graph/id/teach-back/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Did I ask them to say it in their own words, or did I accept a nod or a \"makes sense\"?" .
 <https://github.com/john1hsu/communication-graph/id/teach-back/check/1> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/teach-back> .
