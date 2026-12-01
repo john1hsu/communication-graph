@@ -2770,6 +2770,15 @@
 <https://github.com/john1hsu/communication-graph/id/email-urgency-bias-study#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/email-urgency-bias-study/s3> .
 <https://github.com/john1hsu/communication-graph/id/email-urgency-bias-study#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/email-urgency-bias-study/s4> .
 <https://github.com/john1hsu/communication-graph/id/email-urgency-bias-study#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/email-urgency-bias-study/s5> .
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/communication-graph/blob/main/articles/thinkers-and-works/erina-macgeorge.md" .
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1> .
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2> .
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3> .
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4> .
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5> .
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6> .
 <https://github.com/john1hsu/communication-graph/id/erving-goffman#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/communication-graph/id/erving-goffman#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/communication-graph/id/erving-goffman> .
 <https://github.com/john1hsu/communication-graph/id/erving-goffman#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/communication-graph/blob/main/articles/thinkers-and-works/erving-goffman.md" .
@@ -33038,6 +33047,76 @@
   <https://github.com/john1hsu/communication-graph/id/source/email-urgency-bias-study/s5> <https://schema.org/url> <https://www.lse.ac.uk/asset-library/rftw/thriving-in-a-digital-workplace.pdf> .
 }
 
+<https://github.com/john1hsu/communication-graph/id/erina-macgeorge#graph> {
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://purl.org/dc/terms/created> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2000/01/rdf-schema#label> "Erina MacGeorge" .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#altLabel> "Erina L. MacGeorge" .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#altLabel> "Erina Lynne MacGeorge" .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#definition> "American interpersonal communication scholar, professor of Communication Arts and Sciences at Penn State, who led the research programme that treats advice-giving as a supportive message and who, with Bo Feng, proposed advice response theory to explain when advice is judged good, helps people cope and gets acted on." .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/communication-graph/id/scheme/thinkers-and-works> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#prefLabel> "Erina MacGeorge" .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/advice-giving> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/bo-feng> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/emotional-validation> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/face-and-facework> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/politeness-theory> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/support-response> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/unsolicited-advice> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/vu-li-high-2025> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <https://github.com/john1hsu/communication-graph/ontology#authored> <https://github.com/john1hsu/communication-graph/id/advice-expanding-the-communication-paradigm> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <https://github.com/john1hsu/communication-graph/ontology#authored> <https://github.com/john1hsu/communication-graph/id/testing-advice-response-theory-in-interactions-with-friends> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <https://github.com/john1hsu/communication-graph/ontology#domain> "thinkers-and-works" .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <https://github.com/john1hsu/communication-graph/ontology#evidenceStatus> "historical" .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/thinkers-and-works/erina-macgeorge.md" .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <https://github.com/john1hsu/communication-graph/ontology#introduced> <https://github.com/john1hsu/communication-graph/id/advice-giving> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <https://github.com/john1hsu/communication-graph/ontology#introduced> <https://github.com/john1hsu/communication-graph/id/advice-response-theory> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <https://github.com/john1hsu/communication-graph/ontology#level> "introductory" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1> <http://purl.org/dc/terms/publisher> "Penn State University research portal (Pure), Department of Communication Arts and Sciences" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1> <http://purl.org/dc/terms/title> "Erina Lynne MacGeorge - research profile" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1> <https://schema.org/url> <https://pure.psu.edu/en/persons/erina-lynne-macgeorge/> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2> <http://purl.org/dc/terms/publisher> "Erina L. MacGeorge, The International Encyclopedia of Interpersonal Communication, Wiley (2015), doi:10.1002/9781118540190.wbeic154 - Penn State research portal record" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2> <http://purl.org/dc/terms/title> "Advice" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "primary" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2> <https://schema.org/url> <https://pure.psu.edu/en/publications/advice/> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3> <http://purl.org/dc/terms/publisher> "Erina L. MacGeorge, Bo Feng & Lisa M. Guntzviller, Annals of the International Communication Association 40(1), 213-243 (2016), doi:10.1080/23808985.2015.11735261 - Penn State research portal record" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3> <http://purl.org/dc/terms/title> "Advice: Expanding the Communication Paradigm" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3> <https://schema.org/url> <https://pure.psu.edu/en/publications/advice-expanding-the-communication-paradigm/> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4> <http://purl.org/dc/terms/publisher> "Erina L. MacGeorge, Lisa M. Guntzviller, Lisa K. Hanasono & Bo Feng, Communication Research 43(2), 211-231 (2016), doi:10.1177/0093650213510938 - author copy on eScholarship (University of California)" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4> <http://purl.org/dc/terms/title> "Testing Advice Response Theory in Interactions With Friends" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4> <https://schema.org/url> <https://escholarship.org/content/qt0824p98f/qt0824p98f.pdf> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5> <http://purl.org/dc/terms/publisher> "Graham D. Bodie & Erina L. MacGeorge, chapter 7 in Engaging Theories in Interpersonal Communication, 3rd ed., Routledge (2021), doi:10.4324/9781003195511-8 - Penn State research portal record" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5> <http://purl.org/dc/terms/title> "Dual Process and Advice Response Theories: Explaining Outcomes of Supportive Communication" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "textbook" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5> <https://schema.org/url> <https://pure.psu.edu/en/publications/dual-process-and-advice-response-theories-explaining-outcomes-of-/> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6> <http://purl.org/dc/terms/date> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6> <http://purl.org/dc/terms/publisher> "Bo Feng, Communication Research 41(7), 913-934 (2014), doi:10.1177/0093650212456203 - author copy on eScholarship (University of California)" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6> <http://purl.org/dc/terms/title> "When Should Advice Be Given? Assessing the Role of Sequential Placement of Advice in Supportive Interactions in Two Cultures" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6> <https://schema.org/url> <https://escholarship.org/content/qt5q97d0hj/qt5q97d0hj.pdf?t=o2pq1j> .
+}
+
 <https://github.com/john1hsu/communication-graph/id/erving-goffman#graph> {
   <https://github.com/john1hsu/communication-graph/id/erving-goffman> <http://purl.org/dc/terms/created> "2026-11-09"^^<http://www.w3.org/2001/XMLSchema#date> .
   <https://github.com/john1hsu/communication-graph/id/erving-goffman> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .
@@ -39030,6 +39109,9 @@
   <https://github.com/john1hsu/communication-graph/id/adhocracy> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/alvin-toffler> .
   <https://github.com/john1hsu/communication-graph/id/adler-et-al-2016> <https://github.com/john1hsu/communication-graph/ontology#challenges> <https://github.com/john1hsu/communication-graph/id/performance-review> .
   <https://github.com/john1hsu/communication-graph/id/adriani-et-al-2024> <https://github.com/john1hsu/communication-graph/ontology#supports> <https://github.com/john1hsu/communication-graph/id/nonviolent-communication> .
+  <https://github.com/john1hsu/communication-graph/id/advice-expanding-the-communication-paradigm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
+  <https://github.com/john1hsu/communication-graph/id/advice-expanding-the-communication-paradigm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Work> .
+  <https://github.com/john1hsu/communication-graph/id/advice-expanding-the-communication-paradigm> <https://github.com/john1hsu/communication-graph/ontology#authoredBy> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/advice-giving/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/advice-giving/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/advice-giving/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -39043,9 +39125,12 @@
   <https://github.com/john1hsu/communication-graph/id/advice-giving> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> .
   <https://github.com/john1hsu/communication-graph/id/advice-giving> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/listening> .
   <https://github.com/john1hsu/communication-graph/id/advice-giving> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/social-sciences> .
+  <https://github.com/john1hsu/communication-graph/id/advice-giving> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/advice-giving> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/mentoring> .
   <https://github.com/john1hsu/communication-graph/id/advice-giving> <https://github.com/john1hsu/communication-graph/ontology#contrastsWith> <https://github.com/john1hsu/communication-graph/id/weger-et-al-2014> .
+  <https://github.com/john1hsu/communication-graph/id/advice-giving> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/advice-response-theory> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/advice-giving> .
+  <https://github.com/john1hsu/communication-graph/id/advice-response-theory> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/after-action-review/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/after-action-review/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/after-action-review/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -39677,6 +39762,7 @@
   <https://github.com/john1hsu/communication-graph/id/blowing-the-whistle-on-troubled-software-projects> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/blowing-the-whistle-on-troubled-software-projects> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/upward-communication> .
   <https://github.com/john1hsu/communication-graph/id/blunden-et-al-2025> <https://github.com/john1hsu/communication-graph/ontology#supports> <https://github.com/john1hsu/communication-graph/id/receiving-feedback> .
+  <https://github.com/john1hsu/communication-graph/id/bo-feng> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/bodie-et-al-2013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/bodie-et-al-2013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Study> .
   <https://github.com/john1hsu/communication-graph/id/bodie-et-al-2013> <https://github.com/john1hsu/communication-graph/ontology#demonstrates> <https://github.com/john1hsu/communication-graph/id/listening-styles> .
@@ -42330,6 +42416,7 @@
   <https://github.com/john1hsu/communication-graph/id/emotional-validation> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> .
   <https://github.com/john1hsu/communication-graph/id/emotional-validation> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/listening> .
   <https://github.com/john1hsu/communication-graph/id/emotional-validation> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/social-sciences> .
+  <https://github.com/john1hsu/communication-graph/id/emotional-validation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/emotional-validation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/perceived-partner-responsiveness> .
   <https://github.com/john1hsu/communication-graph/id/emotional-validation> <https://github.com/john1hsu/communication-graph/ontology#complements> <https://github.com/john1hsu/communication-graph/id/advice-giving> .
   <https://github.com/john1hsu/communication-graph/id/empathic-concern> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/apology> .
@@ -42415,6 +42502,7 @@
   <https://github.com/john1hsu/communication-graph/id/erin-meyer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/erin-meyer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .
   <https://github.com/john1hsu/communication-graph/id/erin-meyer> <https://github.com/john1hsu/communication-graph/ontology#authored> <https://github.com/john1hsu/communication-graph/id/the-culture-map> .
+  <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/ernst-et-al-2021> <https://github.com/john1hsu/communication-graph/ontology#challenges> <https://github.com/john1hsu/communication-graph/id/charismatic-leadership-tactics> .
   <https://github.com/john1hsu/communication-graph/id/erving-goffman> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/erving-goffman> <https://github.com/john1hsu/communication-graph/ontology#influenced> <https://github.com/john1hsu/communication-graph/id/face-negotiation-theory> .
@@ -42610,6 +42698,7 @@
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/social-sciences> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/advice-giving> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/denial> .
+  <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erving-goffman> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/individualism-and-collectivism> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/intercultural-competence> .
@@ -44561,6 +44650,7 @@
   <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/communication-graph/id/zone-of-possible-agreement> .
   <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/communication-graph/id/zoom-fatigue> .
   <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/communication-studies> .
+  <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erving-goffman> .
   <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/group-communication> .
   <https://github.com/john1hsu/communication-graph/id/interpersonal-communication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/shannon-weaver-model> .
@@ -46825,6 +46915,7 @@
   <https://github.com/john1hsu/communication-graph/id/politeness-theory> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/social-sciences> .
   <https://github.com/john1hsu/communication-graph/id/politeness-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/advice-giving> .
   <https://github.com/john1hsu/communication-graph/id/politeness-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/communication-accommodation-theory> .
+  <https://github.com/john1hsu/communication-graph/id/politeness-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/politeness-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/face-and-facework> .
   <https://github.com/john1hsu/communication-graph/id/politeness-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/pragmatics> .
   <https://github.com/john1hsu/communication-graph/id/politeness-theory> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/register-and-tone> .
@@ -48995,6 +49086,7 @@
   <https://github.com/john1hsu/communication-graph/id/support-response> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/emotional-validation> .
   <https://github.com/john1hsu/communication-graph/id/support-response> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/empathy-gap> .
   <https://github.com/john1hsu/communication-graph/id/support-response> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/empathy> .
+  <https://github.com/john1hsu/communication-graph/id/support-response> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/support-response> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/listening-styles> .
   <https://github.com/john1hsu/communication-graph/id/support-response> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/listening> .
   <https://github.com/john1hsu/communication-graph/id/support-response> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/perceived-partner-responsiveness> .
@@ -49149,6 +49241,9 @@
   <https://github.com/john1hsu/communication-graph/id/templeton-et-al-2022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Study> .
   <https://github.com/john1hsu/communication-graph/id/templeton-et-al-2022> <https://github.com/john1hsu/communication-graph/ontology#demonstrates> <https://github.com/john1hsu/communication-graph/id/conversational-turn-taking> .
   <https://github.com/john1hsu/communication-graph/id/territoriality> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/proxemics> .
+  <https://github.com/john1hsu/communication-graph/id/testing-advice-response-theory-in-interactions-with-friends> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
+  <https://github.com/john1hsu/communication-graph/id/testing-advice-response-theory-in-interactions-with-friends> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Work> .
+  <https://github.com/john1hsu/communication-graph/id/testing-advice-response-theory-in-interactions-with-friends> <https://github.com/john1hsu/communication-graph/ontology#authoredBy> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/text-signaling> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/informative-headings> .
   <https://github.com/john1hsu/communication-graph/id/text-signaling> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/writing-for-skimmability> .
   <https://github.com/john1hsu/communication-graph/id/tey-et-al-2021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -49443,6 +49538,7 @@
   <https://github.com/john1hsu/communication-graph/id/unequal-participation> <https://github.com/john1hsu/communication-graph/ontology#causedBy> <https://github.com/john1hsu/communication-graph/id/communication-apprehension> .
   <https://github.com/john1hsu/communication-graph/id/unequal-participation> <https://github.com/john1hsu/communication-graph/ontology#causedBy> <https://github.com/john1hsu/communication-graph/id/hybrid-meetings> .
   <https://github.com/john1hsu/communication-graph/id/unnecessary-meetings> <https://github.com/john1hsu/communication-graph/ontology#addressedBy> <https://github.com/john1hsu/communication-graph/id/meeting-agendas> .
+  <https://github.com/john1hsu/communication-graph/id/unsolicited-advice> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/unsolicited-advice> <https://github.com/john1hsu/communication-graph/ontology#addressedBy> <https://github.com/john1hsu/communication-graph/id/advice-giving> .
   <https://github.com/john1hsu/communication-graph/id/uptalk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Concept> .
   <https://github.com/john1hsu/communication-graph/id/uptalk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -49623,6 +49719,7 @@
   <https://github.com/john1hsu/communication-graph/id/vocal-fry> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/social-sciences> .
   <https://github.com/john1hsu/communication-graph/id/vocal-fry> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/sociolinguistics> .
   <https://github.com/john1hsu/communication-graph/id/vrij-fisher-blank-2017> <https://github.com/john1hsu/communication-graph/ontology#supports> <https://github.com/john1hsu/communication-graph/id/information-gathering-interview> .
+  <https://github.com/john1hsu/communication-graph/id/vu-li-high-2025> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/erina-macgeorge> .
   <https://github.com/john1hsu/communication-graph/id/vu-li-high-2025> <https://github.com/john1hsu/communication-graph/ontology#supports> <https://github.com/john1hsu/communication-graph/id/advice-giving> .
   <https://github.com/john1hsu/communication-graph/id/w-charles-redding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/w-charles-redding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .

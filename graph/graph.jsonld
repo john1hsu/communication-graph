@@ -11443,6 +11443,93 @@
    ]
   },
   {
+   "@id": "cm:erina-macgeorge",
+   "@type": "cmo:Person",
+   "cmo:authored": [
+    {
+     "@id": "cm:advice-expanding-the-communication-paradigm"
+    },
+    {
+     "@id": "cm:testing-advice-response-theory-in-interactions-with-friends"
+    }
+   ],
+   "cmo:domain": "thinkers-and-works",
+   "cmo:evidenceStatus": "historical",
+   "cmo:file": "articles/thinkers-and-works/erina-macgeorge.md",
+   "cmo:introduced": [
+    {
+     "@id": "cm:advice-giving"
+    },
+    {
+     "@id": "cm:advice-response-theory"
+    }
+   ],
+   "cmo:level": "introductory",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6"
+    }
+   ],
+   "rdfs:label": "Erina MacGeorge",
+   "skos:altLabel": [
+    "Erina L. MacGeorge",
+    "Erina Lynne MacGeorge"
+   ],
+   "skos:definition": "American interpersonal communication scholar, professor of Communication Arts and Sciences at Penn State, who led the research programme that treats advice-giving as a supportive message and who, with Bo Feng, proposed advice response theory to explain when advice is judged good, helps people cope and gets acted on.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/thinkers-and-works"
+   },
+   "skos:prefLabel": "Erina MacGeorge",
+   "skos:related": [
+    {
+     "@id": "cm:advice-giving"
+    },
+    {
+     "@id": "cm:bo-feng"
+    },
+    {
+     "@id": "cm:emotional-validation"
+    },
+    {
+     "@id": "cm:face-and-facework"
+    },
+    {
+     "@id": "cm:interpersonal-communication"
+    },
+    {
+     "@id": "cm:politeness-theory"
+    },
+    {
+     "@id": "cm:support-response"
+    },
+    {
+     "@id": "cm:unsolicited-advice"
+    },
+    {
+     "@id": "cm:vu-li-high-2025"
+    }
+   ]
+  },
+  {
    "@id": "cm:erving-goffman",
    "@type": "cmo:Person",
    "cmo:authored": [
@@ -61396,6 +61483,90 @@
    "dcterms:title": "Do I Dare Say Something?",
    "schema:url": {
     "@id": "https://www.library.hbs.edu/working-knowledge/do-i-dare-say-something"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Penn State University research portal (Pure), Department of Communication Arts and Sciences",
+   "dcterms:title": "Erina Lynne MacGeorge - research profile",
+   "schema:url": {
+    "@id": "https://pure.psu.edu/en/persons/erina-lynne-macgeorge/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Erina L. MacGeorge, The International Encyclopedia of Interpersonal Communication, Wiley (2015), doi:10.1002/9781118540190.wbeic154 - Penn State research portal record",
+   "dcterms:title": "Advice",
+   "schema:url": {
+    "@id": "https://pure.psu.edu/en/publications/advice/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Erina L. MacGeorge, Bo Feng & Lisa M. Guntzviller, Annals of the International Communication Association 40(1), 213-243 (2016), doi:10.1080/23808985.2015.11735261 - Penn State research portal record",
+   "dcterms:title": "Advice: Expanding the Communication Paradigm",
+   "schema:url": {
+    "@id": "https://pure.psu.edu/en/publications/advice-expanding-the-communication-paradigm/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Erina L. MacGeorge, Lisa M. Guntzviller, Lisa K. Hanasono & Bo Feng, Communication Research 43(2), 211-231 (2016), doi:10.1177/0093650213510938 - author copy on eScholarship (University of California)",
+   "dcterms:title": "Testing Advice Response Theory in Interactions With Friends",
+   "schema:url": {
+    "@id": "https://escholarship.org/content/qt0824p98f/qt0824p98f.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Graham D. Bodie & Erina L. MacGeorge, chapter 7 in Engaging Theories in Interpersonal Communication, 3rd ed., Routledge (2021), doi:10.4324/9781003195511-8 - Penn State research portal record",
+   "dcterms:title": "Dual Process and Advice Response Theories: Explaining Outcomes of Supportive Communication",
+   "schema:url": {
+    "@id": "https://pure.psu.edu/en/publications/dual-process-and-advice-response-theories-explaining-outcomes-of-/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/erina-macgeorge/s6",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-01"
+   },
+   "dcterms:publisher": "Bo Feng, Communication Research 41(7), 913-934 (2014), doi:10.1177/0093650212456203 - author copy on eScholarship (University of California)",
+   "dcterms:title": "When Should Advice Be Given? Assessing the Role of Sequential Placement of Advice in Supportive Interactions in Two Cultures",
+   "schema:url": {
+    "@id": "https://escholarship.org/content/qt5q97d0hj/qt5q97d0hj.pdf?t=o2pq1j"
    }
   },
   {
