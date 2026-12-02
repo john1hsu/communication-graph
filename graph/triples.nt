@@ -11290,6 +11290,87 @@
 <https://github.com/john1hsu/communication-graph/id/meeting-agendas> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/meetings-and-facilitation/meeting-agendas.md" .
 <https://github.com/john1hsu/communication-graph/id/meeting-agendas> <https://github.com/john1hsu/communication-graph/ontology#howTo> <https://github.com/john1hsu/communication-graph/id/meeting-agendas/howto> .
 <https://github.com/john1hsu/communication-graph/id/meeting-agendas> <https://github.com/john1hsu/communication-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Can I name the decision or output this meeting must produce, and could it be done in writing instead?" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/1> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/meeting-design> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/2> <http://www.w3.org/2000/01/rdf-schema#label> "Does every person on the invite have knowledge, authority or a commitment the goal needs?" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/2> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/meeting-design> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/3> <http://www.w3.org/2000/01/rdf-schema#label> "Did I set the length from the agenda rather than accept the calendar default?" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/3> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/meeting-design> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/4> <http://www.w3.org/2000/01/rdf-schema#label> "After the meeting, will each attendee know what was decided and who owns each next step?" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/check/4> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/meeting-design> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/example> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Rewrite> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/example> <https://github.com/john1hsu/communication-graph/ontology#after> "Vendor review - 30 min, five invited (the owners of the three vendors at risk, finance and legal). Agenda sent two days ahead: 'Do we renew Vendor A, and on what terms? Who escalates Vendor B's late delivery?' Status for the other vendors goes out as a written update. Starts on time; decisions and owners are posted in the channel within the hour." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/example> <https://github.com/john1hsu/communication-graph/ontology#before> "Monthly vendor review - 60 min, all twelve invited, no agenda. Each vendor owner talks through their spreadsheet; the call often starts late and runs over, and nobody records who will chase the overdue contract." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/example> <https://github.com/john1hsu/communication-graph/ontology#situation> "A project manager sets up a monthly 60-minute \"vendor review\" with twelve people from finance, legal, IT and the delivery team." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/example> <https://github.com/john1hsu/communication-graph/ontology#why> "The meeting now exists for decisions, includes only the people those decisions need, has a length set by its agenda, and ends with recorded owners, which are the design features linked to attendees rating meetings as effective." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/1> <https://schema.org/position> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/1> <https://schema.org/text> "Write the meeting's goal as the decision or output it must produce; if it only shares routine information, send that in writing instead and cancel." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/2> <https://schema.org/position> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/2> <https://schema.org/text> "Invite only the people whose knowledge, authority or commitment the goal needs, and tell others they will get the outcome." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/3> <https://schema.org/position> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/3> <https://schema.org/text> "Estimate the time the agenda needs, then book slightly less rather than the calendar default." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/4> <https://schema.org/position> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/4> <https://schema.org/text> "Circulate a written agenda with the goal, items and any pre-reading in advance." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/5> <https://schema.org/position> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/5> <https://schema.org/text> "Choose a room or video set-up that lets everyone see, hear and take part, and test the technology for remote attendees." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/6> <https://schema.org/position> "6"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/6> <https://schema.org/text> "Start and end on time, follow the agenda, and assign someone to record decisions and owners." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowToStep> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/7> <https://schema.org/position> "7"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto/7> <https://schema.org/text> "Send decisions and action items straight after, and ask attendees briefly what would make the next one better." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/HowTo> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto> <https://schema.org/name> "Meeting design" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/meeting-design/howto/1> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/meeting-design/howto/2> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/meeting-design/howto/3> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/meeting-design/howto/4> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/meeting-design/howto/5> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/meeting-design/howto/6> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design/howto> <https://schema.org/step> <https://github.com/john1hsu/communication-graph/id/meeting-design/howto/7> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://purl.org/dc/terms/created> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Technique> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2000/01/rdf-schema#label> "Meeting design" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#altLabel> "designing meetings" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#altLabel> "meeting design characteristics" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#altLabel> "meeting planning" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/communication-graph/id/workplace-meetings> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#definition> "Deciding, before a meeting is called, whether it is needed and then setting the features its organiser controls (goal, attendees, length, timing, agenda, room or technology and follow-up) so the time produces decisions and shared understanding." .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/communication-graph/id/scheme/meetings-and-facilitation> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#prefLabel> "Meeting design" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/asynchronous-communication> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/brainwriting> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/hybrid-meetings> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/meeting-agendas> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/meeting-recaps> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/one-remote-all-remote> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/raci-matrix> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/meeting-design/s1> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/meeting-design/s2> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/meeting-design/s3> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/meeting-design/s4> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#addresses> <https://github.com/john1hsu/communication-graph/id/unequal-participation> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#addresses> <https://github.com/john1hsu/communication-graph/id/unnecessary-meetings> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#appliedIn> <https://github.com/john1hsu/communication-graph/id/workplace-meetings> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#complements> <https://github.com/john1hsu/communication-graph/id/facilitation> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#demonstratedBy> <https://github.com/john1hsu/communication-graph/id/cohen-et-al-2011> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#demonstratedBy> <https://github.com/john1hsu/communication-graph/id/leach-et-al-2009> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#domain> "meetings-and-facilitation" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#evidenceStatus> "mixed" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#example> <https://github.com/john1hsu/communication-graph/id/meeting-design/example> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/meetings-and-facilitation/meeting-design.md" .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#howTo> <https://github.com/john1hsu/communication-graph/id/meeting-design/howto> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/steven-rogelberg> .
+<https://github.com/john1hsu/communication-graph/id/meeting-design> <https://github.com/john1hsu/communication-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/communication-graph/id/meeting-recaps/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
 <https://github.com/john1hsu/communication-graph/id/meeting-recaps/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Could someone who missed the meeting tell from my recap alone what was decided and what they need to do?" .
 <https://github.com/john1hsu/communication-graph/id/meeting-recaps/check/1> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/meeting-recaps> .
@@ -25405,6 +25486,30 @@
 <https://github.com/john1hsu/communication-graph/id/source/meeting-agendas/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
 <https://github.com/john1hsu/communication-graph/id/source/meeting-agendas/s5> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "practitioner-journal" .
 <https://github.com/john1hsu/communication-graph/id/source/meeting-agendas/s5> <https://schema.org/url> <https://hbr.org/2015/03/how-to-design-an-agenda-for-an-effective-meeting> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s1> <http://purl.org/dc/terms/date> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s1> <http://purl.org/dc/terms/publisher> "Desmond J. Leach, Steven G. Rogelberg, Peter B. Warr & Jennifer L. Burnfield, Journal of Business and Psychology 24, 65-76, 2009, doi:10.1007/s10869-009-9092-6 (author copy)" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s1> <http://purl.org/dc/terms/title> "Perceived Meeting Effectiveness: The Role of Design Characteristics" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s1> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s1> <https://schema.org/url> <https://www.researchgate.net/profile/Peter_Warr3/publication/227024372_Perceived_Meeting_Effectiveness_The_Role_of_Design_Characteristics/links/0c96053c028f3e9b69000000/Perceived-Meeting-Effectiveness-The-Role-of-Design-Characteristics.pdf> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s2> <http://purl.org/dc/terms/date> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s2> <http://purl.org/dc/terms/publisher> "Melissa A. Cohen, Steven G. Rogelberg, Joseph A. Allen & Alexandra Luong, Group Dynamics - Theory, Research, and Practice 15(1), 90-104, 2011 (University of Nebraska Omaha DigitalCommons record)" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s2> <http://purl.org/dc/terms/title> "Meeting Design Characteristics and Attendee Perceptions of Staff/Team Meeting Quality" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s2> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s2> <https://schema.org/url> <https://digitalcommons.unomaha.edu/psychfacpub/96> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s3> <http://purl.org/dc/terms/date> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s3> <http://purl.org/dc/terms/publisher> "Joseph E. Mroz, Joseph A. Allen, Dana C. Verhoeven & Marissa L. Shuffler, Current Directions in Psychological Science, 2018, doi:10.1177/0963721418776307 (NSF Public Access Repository)" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s3> <http://purl.org/dc/terms/title> "Do We Really Need Another Meeting? The Science of Workplace Meetings" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s3> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s3> <https://schema.org/url> <https://par.nsf.gov/servlets/purl/10086888> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s4> <http://purl.org/dc/terms/date> "2026-12-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s4> <http://purl.org/dc/terms/publisher> "Knowledge at Wharton (University of Pennsylvania), interview with Steven G. Rogelberg, 27 February 2019" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s4> <http://purl.org/dc/terms/title> "Less Fluff, More Stuff: The Science of Productive Meetings" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/communication-graph/id/source/meeting-design/s4> <https://schema.org/url> <https://knowledge.wharton.upenn.edu/article/less-fluff-more-stuff-how-to-make-meetings-more-productive> .
 <https://github.com/john1hsu/communication-graph/id/source/meeting-recaps/s1> <http://purl.org/dc/terms/date> "2026-11-10"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/communication-graph/id/source/meeting-recaps/s1> <http://purl.org/dc/terms/publisher> "Joseph E. Mroz, Joseph A. Allen, Dana C. Verhoeven & Marissa L. Shuffler, Current Directions in Psychological Science 27(6), 484-491, 2018, doi:10.1177/0963721418776307 (CORE open-access copy)" .
 <https://github.com/john1hsu/communication-graph/id/source/meeting-recaps/s1> <http://purl.org/dc/terms/title> "Do We Really Need Another Meeting? The Science of Workplace Meetings" .

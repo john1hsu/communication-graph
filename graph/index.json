@@ -22222,6 +22222,125 @@
   ]
  },
  {
+  "id": "cm:meeting-design",
+  "title": "Meeting design",
+  "aliases": [
+   "meeting design characteristics",
+   "designing meetings",
+   "meeting planning"
+  ],
+  "type": "Technique",
+  "domain": "meetings-and-facilitation",
+  "level": "introductory",
+  "evidenceStatus": "mixed",
+  "file": "articles/meetings-and-facilitation/meeting-design.md",
+  "created": "2026-12-02",
+  "summary": "Deciding, before a meeting is called, whether it is needed and then setting the features its organiser controls (goal, attendees, length, timing, agenda, room or technology and follow-up) so the time produces decisions and shared understanding.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "cm:workplace-meetings"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:meeting-agendas"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:meeting-recaps"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:one-remote-all-remote"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:hybrid-meetings"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:asynchronous-communication"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:raci-matrix"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:brainwriting"
+   },
+   {
+    "predicate": "cmo:appliedIn",
+    "object": "cm:workplace-meetings",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:demonstratedBy",
+    "object": "cm:leach-et-al-2009",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:demonstratedBy",
+    "object": "cm:cohen-et-al-2011",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:addresses",
+    "object": "cm:unnecessary-meetings",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:addresses",
+    "object": "cm:unequal-participation",
+    "source": "s4",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:complements",
+    "object": "cm:facilitation",
+    "source": "s3",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:introducedBy",
+    "object": "cm:steven-rogelberg",
+    "source": "s1",
+    "confidence": "medium"
+   }
+  ],
+  "selfCheck": [
+   "Can I name the decision or output this meeting must produce, and could it be done in writing instead?",
+   "Does every person on the invite have knowledge, authority or a commitment the goal needs?",
+   "Did I set the length from the agenda rather than accept the calendar default?",
+   "After the meeting, will each attendee know what was decided and who owns each next step?"
+  ],
+  "steps": [
+   "Write the meeting's goal as the decision or output it must produce; if it only shares routine information, send that in writing instead and cancel.",
+   "Invite only the people whose knowledge, authority or commitment the goal needs, and tell others they will get the outcome.",
+   "Estimate the time the agenda needs, then book slightly less rather than the calendar default.",
+   "Circulate a written agenda with the goal, items and any pre-reading in advance.",
+   "Choose a room or video set-up that lets everyone see, hear and take part, and test the technology for remote attendees.",
+   "Start and end on time, follow the agenda, and assign someone to record decisions and owners.",
+   "Send decisions and action items straight after, and ask attendees briefly what would make the next one better."
+  ],
+  "example": {
+   "situation": "A project manager sets up a monthly 60-minute \"vendor review\" with twelve people from finance, legal, IT and the delivery team.",
+   "before": "Monthly vendor review - 60 min, all twelve invited, no agenda. Each vendor owner talks through their spreadsheet; the call often starts late and runs over, and nobody records who will chase the overdue contract.",
+   "after": "Vendor review - 30 min, five invited (the owners of the three vendors at risk, finance and legal). Agenda sent two days ahead: 'Do we renew Vendor A, and on what terms? Who escalates Vendor B's late delivery?' Status for the other vendors goes out as a written update. Starts on time; decisions and owners are posted in the channel within the hour.",
+   "why": "The meeting now exists for decisions, includes only the people those decisions need, has a length set by its agenda, and ends with recorded owners, which are the design features linked to attendees rating meetings as effective."
+  },
+  "source_urls": [
+   "https://www.researchgate.net/profile/Peter_Warr3/publication/227024372_Perceived_Meeting_Effectiveness_The_Role_of_Design_Characteristics/links/0c96053c028f3e9b69000000/Perceived-Meeting-Effectiveness-The-Role-of-Design-Characteristics.pdf",
+   "https://digitalcommons.unomaha.edu/psychfacpub/96",
+   "https://par.nsf.gov/servlets/purl/10086888",
+   "https://knowledge.wharton.upenn.edu/article/less-fluff-more-stuff-how-to-make-meetings-more-productive"
+  ]
+ },
+ {
   "id": "cm:meeting-recaps",
   "title": "Meeting recaps",
   "aliases": [

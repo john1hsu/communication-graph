@@ -19543,6 +19543,100 @@
    ]
   },
   {
+   "@id": "cm:meeting-design",
+   "@type": "cmo:Technique",
+   "cmo:addresses": [
+    {
+     "@id": "cm:unequal-participation"
+    },
+    {
+     "@id": "cm:unnecessary-meetings"
+    }
+   ],
+   "cmo:appliedIn": {
+    "@id": "cm:workplace-meetings"
+   },
+   "cmo:complements": {
+    "@id": "cm:facilitation"
+   },
+   "cmo:demonstratedBy": [
+    {
+     "@id": "cm:cohen-et-al-2011"
+    },
+    {
+     "@id": "cm:leach-et-al-2009"
+    }
+   ],
+   "cmo:domain": "meetings-and-facilitation",
+   "cmo:evidenceStatus": "mixed",
+   "cmo:example": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/example"
+   },
+   "cmo:file": "articles/meetings-and-facilitation/meeting-design.md",
+   "cmo:howTo": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto"
+   },
+   "cmo:introducedBy": {
+    "@id": "cm:steven-rogelberg"
+   },
+   "cmo:level": "introductory",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/meeting-design/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/meeting-design/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/meeting-design/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/meeting-design/s4"
+    }
+   ],
+   "rdfs:label": "Meeting design",
+   "skos:altLabel": [
+    "designing meetings",
+    "meeting design characteristics",
+    "meeting planning"
+   ],
+   "skos:broader": {
+    "@id": "cm:workplace-meetings"
+   },
+   "skos:definition": "Deciding, before a meeting is called, whether it is needed and then setting the features its organiser controls (goal, attendees, length, timing, agenda, room or technology and follow-up) so the time produces decisions and shared understanding.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/meetings-and-facilitation"
+   },
+   "skos:prefLabel": "Meeting design",
+   "skos:related": [
+    {
+     "@id": "cm:asynchronous-communication"
+    },
+    {
+     "@id": "cm:brainwriting"
+    },
+    {
+     "@id": "cm:hybrid-meetings"
+    },
+    {
+     "@id": "cm:meeting-agendas"
+    },
+    {
+     "@id": "cm:meeting-recaps"
+    },
+    {
+     "@id": "cm:one-remote-all-remote"
+    },
+    {
+     "@id": "cm:raci-matrix"
+    }
+   ]
+  },
+  {
    "@id": "cm:meeting-recaps",
    "@type": "cmo:Technique",
    "cmo:addresses": {
@@ -45948,6 +46042,116 @@
    "schema:text": "Open the meeting by restating its purpose, follow the agenda, and end when the questions are answered."
   },
   {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/check/1",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:meeting-design"
+   },
+   "rdfs:label": "Can I name the decision or output this meeting must produce, and could it be done in writing instead?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/check/2",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:meeting-design"
+   },
+   "rdfs:label": "Does every person on the invite have knowledge, authority or a commitment the goal needs?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/check/3",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:meeting-design"
+   },
+   "rdfs:label": "Did I set the length from the agenda rather than accept the calendar default?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/check/4",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:meeting-design"
+   },
+   "rdfs:label": "After the meeting, will each attendee know what was decided and who owns each next step?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/example",
+   "@type": "cmo:Rewrite",
+   "cmo:after": "Vendor review - 30 min, five invited (the owners of the three vendors at risk, finance and legal). Agenda sent two days ahead: 'Do we renew Vendor A, and on what terms? Who escalates Vendor B's late delivery?' Status for the other vendors goes out as a written update. Starts on time; decisions and owners are posted in the channel within the hour.",
+   "cmo:before": "Monthly vendor review - 60 min, all twelve invited, no agenda. Each vendor owner talks through their spreadsheet; the call often starts late and runs over, and nobody records who will chase the overdue contract.",
+   "cmo:situation": "A project manager sets up a monthly 60-minute \"vendor review\" with twelve people from finance, legal, IT and the delivery team.",
+   "cmo:why": "The meeting now exists for decisions, includes only the people those decisions need, has a length set by its agenda, and ends with recorded owners, which are the design features linked to attendees rating meetings as effective."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto",
+   "@type": "schema:HowTo",
+   "schema:name": "Meeting design",
+   "schema:step": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/6"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/7"
+    }
+   ]
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/1",
+   "@type": "schema:HowToStep",
+   "schema:position": 1,
+   "schema:text": "Write the meeting's goal as the decision or output it must produce; if it only shares routine information, send that in writing instead and cancel."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/2",
+   "@type": "schema:HowToStep",
+   "schema:position": 2,
+   "schema:text": "Invite only the people whose knowledge, authority or commitment the goal needs, and tell others they will get the outcome."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/3",
+   "@type": "schema:HowToStep",
+   "schema:position": 3,
+   "schema:text": "Estimate the time the agenda needs, then book slightly less rather than the calendar default."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/4",
+   "@type": "schema:HowToStep",
+   "schema:position": 4,
+   "schema:text": "Circulate a written agenda with the goal, items and any pre-reading in advance."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/5",
+   "@type": "schema:HowToStep",
+   "schema:position": 5,
+   "schema:text": "Choose a room or video set-up that lets everyone see, hear and take part, and test the technology for remote attendees."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/6",
+   "@type": "schema:HowToStep",
+   "schema:position": 6,
+   "schema:text": "Start and end on time, follow the agenda, and assign someone to record decisions and owners."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/meeting-design/howto/7",
+   "@type": "schema:HowToStep",
+   "schema:position": 7,
+   "schema:text": "Send decisions and action items straight after, and ask attendees briefly what would make the next one better."
+  },
+  {
    "@id": "https://github.com/john1hsu/communication-graph/id/meeting-recaps/check/1",
    "@type": "cmo:SelfCheckQuestion",
    "cmo:questionFor": {
@@ -68497,6 +68701,62 @@
    "dcterms:title": "How to Design an Agenda for an Effective Meeting",
    "schema:url": {
     "@id": "https://hbr.org/2015/03/how-to-design-an-agenda-for-an-effective-meeting"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/meeting-design/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Desmond J. Leach, Steven G. Rogelberg, Peter B. Warr & Jennifer L. Burnfield, Journal of Business and Psychology 24, 65-76, 2009, doi:10.1007/s10869-009-9092-6 (author copy)",
+   "dcterms:title": "Perceived Meeting Effectiveness: The Role of Design Characteristics",
+   "schema:url": {
+    "@id": "https://www.researchgate.net/profile/Peter_Warr3/publication/227024372_Perceived_Meeting_Effectiveness_The_Role_of_Design_Characteristics/links/0c96053c028f3e9b69000000/Perceived-Meeting-Effectiveness-The-Role-of-Design-Characteristics.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/meeting-design/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Melissa A. Cohen, Steven G. Rogelberg, Joseph A. Allen & Alexandra Luong, Group Dynamics - Theory, Research, and Practice 15(1), 90-104, 2011 (University of Nebraska Omaha DigitalCommons record)",
+   "dcterms:title": "Meeting Design Characteristics and Attendee Perceptions of Staff/Team Meeting Quality",
+   "schema:url": {
+    "@id": "https://digitalcommons.unomaha.edu/psychfacpub/96"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/meeting-design/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Joseph E. Mroz, Joseph A. Allen, Dana C. Verhoeven & Marissa L. Shuffler, Current Directions in Psychological Science, 2018, doi:10.1177/0963721418776307 (NSF Public Access Repository)",
+   "dcterms:title": "Do We Really Need Another Meeting? The Science of Workplace Meetings",
+   "schema:url": {
+    "@id": "https://par.nsf.gov/servlets/purl/10086888"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/meeting-design/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-02"
+   },
+   "dcterms:publisher": "Knowledge at Wharton (University of Pennsylvania), interview with Steven G. Rogelberg, 27 February 2019",
+   "dcterms:title": "Less Fluff, More Stuff: The Science of Productive Meetings",
+   "schema:url": {
+    "@id": "https://knowledge.wharton.upenn.edu/article/less-fluff-more-stuff-how-to-make-meetings-more-productive"
    }
   },
   {

@@ -55,9 +55,9 @@ _Which techniques, frameworks and principles fix the most problems or build the 
 | `cm:i-statements` | 2 | Accusatory you-statements, Defensiveness |
 | `cm:interests-vs-positions` | 2 | Mythical fixed-pie bias, Positional bargaining |
 | `cm:listening` | 2 | Defensiveness, Interrupting |
-| `cm:mindfulness` | 2 | Emotion regulation, Workplace stress |
+| `cm:meeting-design` | 2 | Unequal participation, unnecessary-meetings |
 
-…and 88 more.
+…and 89 more.
 
 ## Toolkit by situation
 
@@ -96,7 +96,7 @@ _For each situation, channel or format, which techniques apply or give it struct
 | `cm:delivering-bad-news` | `cm:spikes-protocol` |
 | `cm:difficult-conversation` | `cm:active-listening` |
 
-…and 194 more.
+…and 195 more.
 
 ## Myths and contested advice
 
@@ -135,7 +135,7 @@ _Which pieces of communication advice are contested, mixed or failed to replicat
 | `cm:reading-lies-from-body-language` | contested | `cm:depaulo-et-al-2003` |
 | `cm:reading-lies-from-body-language` | contested | `cm:hartwig-bond-2011` |
 
-…and 259 more.
+…and 260 more.
 
 ## Concepts with no recorded origin (gap)
 

@@ -2287,6 +2287,30 @@ Ask yourself:
 - Did the agenda reach people early enough for them to actually prepare?
 - At the end, can I point to an answer for each question on the agenda?
 
+### [Meeting design](../articles/meetings-and-facilitation/meeting-design.md) — Technique
+
+1. Write the meeting's goal as the decision or output it must produce; if it only shares routine information, send that in writing instead and cancel.
+2. Invite only the people whose knowledge, authority or commitment the goal needs, and tell others they will get the outcome.
+3. Estimate the time the agenda needs, then book slightly less rather than the calendar default.
+4. Circulate a written agenda with the goal, items and any pre-reading in advance.
+5. Choose a room or video set-up that lets everyone see, hear and take part, and test the technology for remote attendees.
+6. Start and end on time, follow the agenda, and assign someone to record decisions and owners.
+7. Send decisions and action items straight after, and ask attendees briefly what would make the next one better.
+
+*A project manager sets up a monthly 60-minute "vendor review" with twelve people from finance, legal, IT and the delivery team.*
+
+| Before | After |
+|---|---|
+| Monthly vendor review - 60 min, all twelve invited, no agenda. Each vendor owner talks through their spreadsheet; the call often starts late and runs over, and nobody records who will chase the overdue contract. | Vendor review - 30 min, five invited (the owners of the three vendors at risk, finance and legal). Agenda sent two days ahead: 'Do we renew Vendor A, and on what terms? Who escalates Vendor B's late delivery?' Status for the other vendors goes out as a written update. Starts on time; decisions and owners are posted in the channel within the hour. |
+
+**Why:** The meeting now exists for decisions, includes only the people those decisions need, has a length set by its agenda, and ends with recorded owners, which are the design features linked to attendees rating meetings as effective.
+
+Ask yourself:
+- Can I name the decision or output this meeting must produce, and could it be done in writing instead?
+- Does every person on the invite have knowledge, authority or a commitment the goal needs?
+- Did I set the length from the agenda rather than accept the calendar default?
+- After the meeting, will each attendee know what was decided and who owns each next step?
+
 ### [Meeting recaps](../articles/meetings-and-facilitation/meeting-recaps.md) — Technique
 
 1. Before the meeting ends, read the decisions and action items aloud and get each owner to confirm their task and date in the room.
