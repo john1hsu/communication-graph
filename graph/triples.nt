@@ -30532,6 +30532,42 @@
 <https://github.com/john1hsu/communication-graph/id/source/the-physician-as-teacher/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
 <https://github.com/john1hsu/communication-graph/id/source/the-physician-as-teacher/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/communication-graph/id/source/the-physician-as-teacher/s4> <https://schema.org/url> <https://catalog.lib.msu.edu/Record/folio.in00000739621/Description> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s1> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s1> <http://purl.org/dc/terms/publisher> "Nalini Ambady & Robert Rosenthal, Psychological Bulletin 111(2), 1992, pp. 256-274 (CORE open-access copy)" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s1> <http://purl.org/dc/terms/title> "Thin Slices of Expressive Behavior as Predictors of Interpersonal Consequences: A Meta-Analysis" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s1> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s1> <https://schema.org/url> <https://core.ac.uk/download/283867479.pdf> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s2> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s2> <http://purl.org/dc/terms/publisher> "Nalini Ambady & Robert Rosenthal, Journal of Personality and Social Psychology 64(3), 1993, pp. 431-441 (course-reading copy, Stony Brook University)" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s2> <http://purl.org/dc/terms/title> "Half a Minute: Predicting Teacher Evaluations From Thin Slices of Nonverbal Behavior and Physical Attractiveness" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s2> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s2> <https://schema.org/url> <https://www.math.stonybrook.edu/~bishop/classes/math598.F25/Half_a_Minute.pdf> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s3> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s3> <http://purl.org/dc/terms/publisher> "Nora A. Murphy, Judith A. Hall, Marianne Schmid Mast et al., Personality and Social Psychology Bulletin 41(2), 2015, pp. 199-213 (EPFL Infoscience copy)" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s3> <http://purl.org/dc/terms/title> "Reliability and Validity of Nonverbal Thin Slices in Social Interactions" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s3> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s3> <https://schema.org/url> <https://infoscience.epfl.ch/record/218118/files/Murphy_PSPB_2014.pdf> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s4> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s4> <http://purl.org/dc/terms/publisher> "Nora A. Murphy & Judith A. Hall, Frontiers in Psychology 12, 2021, article 667326" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s4> <http://purl.org/dc/terms/title> "Capturing Behavior in Small Doses: A Review of Comparative Research in Evaluating Thin Slices for Behavioral Measurement" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s4> <https://schema.org/url> <https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.667326/full> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s5> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s5> <http://purl.org/dc/terms/publisher> "Dana R. Carney, C. Randall Colvin & Judith A. Hall (authors' preprint, Columbia Business School)" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s5> <http://purl.org/dc/terms/title> "A Thin Slice Perspective on the Accuracy of First Impressions" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s5> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s5> <https://schema.org/url> <https://business.columbia.edu/sites/default/files-efs/pubfiles/3102/slices.preprint.pdf> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s6> <http://purl.org/dc/terms/date> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s6> <http://purl.org/dc/terms/publisher> "British Psychological Society Research Digest, 2016 (on Swider, Barrick & Harris, Journal of Applied Psychology, 2016)" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s6> <http://purl.org/dc/terms/title> "Psychologists have looked into the importance of the pre-interview chitchat" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s6> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "institutional" .
+<https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s6> <https://schema.org/url> <https://www.bps.org.uk/research-digest/psychologists-have-looked-importance-pre-interview-chitchat> .
 <https://github.com/john1hsu/communication-graph/id/source/thomas-gilovich/s1> <http://purl.org/dc/terms/date> "2026-11-04"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/communication-graph/id/source/thomas-gilovich/s1> <http://purl.org/dc/terms/publisher> "Gilovich, Savitsky & Medvec, Journal of Personality and Social Psychology 75(2), 332-346, 1998 (Kellogg School of Management research record)" .
 <https://github.com/john1hsu/communication-graph/id/source/thomas-gilovich/s1> <http://purl.org/dc/terms/title> "The illusion of transparency: Biased assessments of others' ability to read our emotional states" .
@@ -32752,6 +32788,40 @@
 <https://github.com/john1hsu/communication-graph/id/the-physician-as-teacher> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/thinkers-and-works/the-physician-as-teacher.md" .
 <https://github.com/john1hsu/communication-graph/id/the-physician-as-teacher> <https://github.com/john1hsu/communication-graph/ontology#introduces> <https://github.com/john1hsu/communication-graph/id/feedback-sandwich> .
 <https://github.com/john1hsu/communication-graph/id/the-physician-as-teacher> <https://github.com/john1hsu/communication-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://purl.org/dc/terms/created> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Phenomenon> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2000/01/rdf-schema#label> "Thin-slice judgments" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#altLabel> "brief-exposure impressions" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#altLabel> "thin slices of behaviour" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#altLabel> "thin slices of expressive behavior" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#altLabel> "thin slices" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#altLabel> "thin slicing" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/communication-graph/id/nonverbal-communication> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#definition> "The finding that people form impressions of a stranger from a few seconds to a few minutes of nonverbal and vocal behaviour, and that these impressions predict later ratings and outcomes surprisingly well, though their accuracy depends on what is being judged." .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/communication-graph/id/scheme/nonverbal-and-voice> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#prefLabel> "Thin-slice judgments" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/facial-expressions> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/interpersonal-accuracy> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/judith-a-hall> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/paralanguage> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/primacy-and-recency-effects> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/reading-lies-from-body-language> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s1> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s2> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s3> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s4> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s5> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s6> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#appliedIn> <https://github.com/john1hsu/communication-graph/id/job-interview> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#demonstratedBy> <https://github.com/john1hsu/communication-graph/id/ambady-rosenthal-1992> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#demonstratedBy> <https://github.com/john1hsu/communication-graph/id/ambady-rosenthal-1993> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#domain> "nonverbal-and-voice" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#evidenceStatus> "robust" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/nonverbal-and-voice/thin-slice-judgments.md" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/nalini-ambady> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#studiedIn> <https://github.com/john1hsu/communication-graph/id/social-psychology> .
+<https://github.com/john1hsu/communication-graph/id/thin-slice-judgments> <https://github.com/john1hsu/communication-graph/ontology#supportedBy> <https://github.com/john1hsu/communication-graph/id/murphy-et-al-2015> .
 <https://github.com/john1hsu/communication-graph/id/thomas-gilovich> <http://purl.org/dc/terms/created> "2026-11-04"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/communication-graph/id/thomas-gilovich> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .
 <https://github.com/john1hsu/communication-graph/id/thomas-gilovich> <http://www.w3.org/2000/01/rdf-schema#label> "Thomas Gilovich" .

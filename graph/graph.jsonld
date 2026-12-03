@@ -33391,6 +33391,94 @@
    ]
   },
   {
+   "@id": "cm:thin-slice-judgments",
+   "@type": "cmo:Phenomenon",
+   "cmo:appliedIn": {
+    "@id": "cm:job-interview"
+   },
+   "cmo:demonstratedBy": [
+    {
+     "@id": "cm:ambady-rosenthal-1992"
+    },
+    {
+     "@id": "cm:ambady-rosenthal-1993"
+    }
+   ],
+   "cmo:domain": "nonverbal-and-voice",
+   "cmo:evidenceStatus": "robust",
+   "cmo:file": "articles/nonverbal-and-voice/thin-slice-judgments.md",
+   "cmo:introducedBy": {
+    "@id": "cm:nalini-ambady"
+   },
+   "cmo:level": "intermediate",
+   "cmo:studiedIn": {
+    "@id": "cm:social-psychology"
+   },
+   "cmo:supportedBy": {
+    "@id": "cm:murphy-et-al-2015"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s6"
+    }
+   ],
+   "rdfs:label": "Thin-slice judgments",
+   "skos:altLabel": [
+    "brief-exposure impressions",
+    "thin slices of behaviour",
+    "thin slices of expressive behavior",
+    "thin slices",
+    "thin slicing"
+   ],
+   "skos:broader": {
+    "@id": "cm:nonverbal-communication"
+   },
+   "skos:definition": "The finding that people form impressions of a stranger from a few seconds to a few minutes of nonverbal and vocal behaviour, and that these impressions predict later ratings and outcomes surprisingly well, though their accuracy depends on what is being judged.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/nonverbal-and-voice"
+   },
+   "skos:prefLabel": "Thin-slice judgments",
+   "skos:related": [
+    {
+     "@id": "cm:facial-expressions"
+    },
+    {
+     "@id": "cm:interpersonal-accuracy"
+    },
+    {
+     "@id": "cm:judith-a-hall"
+    },
+    {
+     "@id": "cm:paralanguage"
+    },
+    {
+     "@id": "cm:primacy-and-recency-effects"
+    },
+    {
+     "@id": "cm:reading-lies-from-body-language"
+    }
+   ]
+  },
+  {
    "@id": "cm:thomas-gilovich",
    "@type": "cmo:Person",
    "cmo:authored": {
@@ -80475,6 +80563,90 @@
    "dcterms:title": "The physician as teacher (catalogue record, 1st ed., 1987)",
    "schema:url": {
     "@id": "https://catalog.lib.msu.edu/Record/folio.in00000739621/Description"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Nalini Ambady & Robert Rosenthal, Psychological Bulletin 111(2), 1992, pp. 256-274 (CORE open-access copy)",
+   "dcterms:title": "Thin Slices of Expressive Behavior as Predictors of Interpersonal Consequences: A Meta-Analysis",
+   "schema:url": {
+    "@id": "https://core.ac.uk/download/283867479.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Nalini Ambady & Robert Rosenthal, Journal of Personality and Social Psychology 64(3), 1993, pp. 431-441 (course-reading copy, Stony Brook University)",
+   "dcterms:title": "Half a Minute: Predicting Teacher Evaluations From Thin Slices of Nonverbal Behavior and Physical Attractiveness",
+   "schema:url": {
+    "@id": "https://www.math.stonybrook.edu/~bishop/classes/math598.F25/Half_a_Minute.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Nora A. Murphy, Judith A. Hall, Marianne Schmid Mast et al., Personality and Social Psychology Bulletin 41(2), 2015, pp. 199-213 (EPFL Infoscience copy)",
+   "dcterms:title": "Reliability and Validity of Nonverbal Thin Slices in Social Interactions",
+   "schema:url": {
+    "@id": "https://infoscience.epfl.ch/record/218118/files/Murphy_PSPB_2014.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Nora A. Murphy & Judith A. Hall, Frontiers in Psychology 12, 2021, article 667326",
+   "dcterms:title": "Capturing Behavior in Small Doses: A Review of Comparative Research in Evaluating Thin Slices for Behavioral Measurement",
+   "schema:url": {
+    "@id": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.667326/full"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "Dana R. Carney, C. Randall Colvin & Judith A. Hall (authors' preprint, Columbia Business School)",
+   "dcterms:title": "A Thin Slice Perspective on the Accuracy of First Impressions",
+   "schema:url": {
+    "@id": "https://business.columbia.edu/sites/default/files-efs/pubfiles/3102/slices.preprint.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/thin-slice-judgments/s6",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "institutional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-03"
+   },
+   "dcterms:publisher": "British Psychological Society Research Digest, 2016 (on Swider, Barrick & Harris, Journal of Applied Psychology, 2016)",
+   "dcterms:title": "Psychologists have looked into the importance of the pre-interview chitchat",
+   "schema:url": {
+    "@id": "https://www.bps.org.uk/research-digest/psychologists-have-looked-importance-pre-interview-chitchat"
    }
   },
   {
