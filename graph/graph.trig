@@ -3229,6 +3229,15 @@
 <https://github.com/john1hsu/communication-graph/id/weger-et-al-2014#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/weger-et-al-2014/s4> .
 <https://github.com/john1hsu/communication-graph/id/weger-et-al-2014#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/weger-et-al-2014/s5> .
 <https://github.com/john1hsu/communication-graph/id/weger-et-al-2014#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/weger-et-al-2014/s6> .
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/communication-graph/blob/main/articles/thinkers-and-works/william-l-benoit.md" .
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1> .
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2> .
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3> .
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4> .
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5> .
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6> .
 <https://github.com/john1hsu/communication-graph/id/william-strunk-jr#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://github.com/john1hsu/communication-graph/id/william-strunk-jr#graph> <http://purl.org/dc/terms/subject> <https://github.com/john1hsu/communication-graph/id/william-strunk-jr> .
 <https://github.com/john1hsu/communication-graph/id/william-strunk-jr#graph> <http://purl.org/dc/terms/source> "https://github.com/john1hsu/communication-graph/blob/main/articles/thinkers-and-works/william-strunk-jr.md" .
@@ -36646,6 +36655,77 @@
   <https://github.com/john1hsu/communication-graph/id/weger-et-al-2014> <https://github.com/john1hsu/communication-graph/ontology#level> "intermediate" .
 }
 
+<https://github.com/john1hsu/communication-graph/id/william-l-benoit#graph> {
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1> <http://purl.org/dc/terms/publisher> "Benoit, W. L., Public Relations Review 23(2), 177-186, 1997 (reprint hosted by the University of Oklahoma Department of Communication)" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1> <http://purl.org/dc/terms/title> "Image repair discourse and crisis communication" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1> <https://schema.org/url> <https://www.ou.edu/deptcomm/dodjcc/groups/98A1/Benoit.htm> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2> <http://purl.org/dc/terms/publisher> "Benoit, W. L., State University of New York Press, 2024 (publisher excerpt)" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2> <http://purl.org/dc/terms/title> "Image Repair Theory Extended (chapter 1 excerpt of Accounts, Excuses, and Apologies)" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "primary" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2> <https://schema.org/url> <https://sunypress.edu/content/download/900818/7664234/version/1/file/9781438496078_excerpt.pdf> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3> <http://purl.org/dc/terms/publisher> "Benoit, W. L., State University of New York Press, 2024 (Project MUSE book record)" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3> <http://purl.org/dc/terms/title> "Accounts, Excuses, and Apologies: Image Repair Theory Extended" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "primary" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3> <https://schema.org/url> <https://muse.jhu.edu/book/133869> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4> <http://purl.org/dc/terms/publisher> "Department of Communication, University of Missouri" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4> <http://purl.org/dc/terms/title> "William L. Benoit (faculty profile)" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "academic" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4> <https://schema.org/url> <https://communication.missouri.edu/node/258> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5> <http://purl.org/dc/terms/publisher> "Kim, S., Avery, E. J. & Lariscy, R. W., Public Relations Review 35, 446-448, 2009, doi:10.1016/j.pubrev.2009.08.002 (author copy, Chinese University of Hong Kong)" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5> <http://purl.org/dc/terms/title> "Are crisis communicators practicing what we preach?: An evaluation of crisis response strategy analyzed in public relations research from 1991 to 2009" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5> <https://schema.org/url> <https://www.com.cuhk.edu.hk/publication/sora-journal-2009-crisis.pdf> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6> <http://purl.org/dc/terms/date> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6> <http://purl.org/dc/terms/publisher> "Ferguson, D. P., Wallace, J. D. & Chandler, R. C., Public Relations Journal 6(1), Public Relations Society of America, 2012 (CORE open-access copy)" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6> <http://purl.org/dc/terms/title> "Rehabilitating Your Organization's Image: Public Relations Professionals' Perceptions of the Effectiveness and Ethicality of Image Repair Strategies in Crisis Situations" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+  <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6> <https://schema.org/url> <https://core.ac.uk/download/201836452.pdf> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://purl.org/dc/terms/created> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2000/01/rdf-schema#label> "William L. Benoit" .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#altLabel> "Bill Benoit" .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#altLabel> "W. L. Benoit" .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#altLabel> "William Benoit" .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#definition> "American communication scholar who developed image repair theory (first published as image restoration theory), a typology of the messages people and organizations use to defend a damaged reputation - denial, evading responsibility, reducing offensiveness, corrective action and mortification - set out in his book Accounts, Excuses, and Apologies." .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/communication-graph/id/scheme/thinkers-and-works> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#prefLabel> "William L. Benoit" .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/apology> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/crisis-communication> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/face-and-facework> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/impression-management> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/persuasion> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/situational-crisis-communication-theory> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/social-accounts> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/trust-repair> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <https://github.com/john1hsu/communication-graph/ontology#authored> <https://github.com/john1hsu/communication-graph/id/accounts-excuses-and-apologies> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <https://github.com/john1hsu/communication-graph/ontology#domain> "thinkers-and-works" .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <https://github.com/john1hsu/communication-graph/ontology#evidenceStatus> "historical" .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/thinkers-and-works/william-l-benoit.md" .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <https://github.com/john1hsu/communication-graph/ontology#influenced> <https://github.com/john1hsu/communication-graph/id/crisis-communication> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <https://github.com/john1hsu/communication-graph/ontology#introduced> <https://github.com/john1hsu/communication-graph/id/denial> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <https://github.com/john1hsu/communication-graph/ontology#introduced> <https://github.com/john1hsu/communication-graph/id/image-repair-theory> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <https://github.com/john1hsu/communication-graph/ontology#level> "introductory" .
+}
+
 <https://github.com/john1hsu/communication-graph/id/william-strunk-jr#graph> {
   <https://github.com/john1hsu/communication-graph/id/source/william-strunk-jr/s1> <http://purl.org/dc/terms/date> "2026-11-03"^^<http://www.w3.org/2001/XMLSchema#date> .
   <https://github.com/john1hsu/communication-graph/id/source/william-strunk-jr/s1> <http://purl.org/dc/terms/publisher> "William Strunk Jr., Cornell University; Project Gutenberg eBook" .
@@ -39132,6 +39212,9 @@
   <https://github.com/john1hsu/communication-graph/id/abstract-language> <https://github.com/john1hsu/communication-graph/ontology#causedBy> <https://github.com/john1hsu/communication-graph/id/curse-of-knowledge> .
   <https://github.com/john1hsu/communication-graph/id/abstract> <https://github.com/john1hsu/communication-graph/ontology#contrastsWith> <https://github.com/john1hsu/communication-graph/id/executive-summary> .
   <https://github.com/john1hsu/communication-graph/id/accessible-communication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/slide-design> .
+  <https://github.com/john1hsu/communication-graph/id/accounts-excuses-and-apologies> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
+  <https://github.com/john1hsu/communication-graph/id/accounts-excuses-and-apologies> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Work> .
+  <https://github.com/john1hsu/communication-graph/id/accounts-excuses-and-apologies> <https://github.com/john1hsu/communication-graph/ontology#authoredBy> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/accusatory-you-statements/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/accusatory-you-statements/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/accusatory-you-statements/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -39530,6 +39613,7 @@
   <https://github.com/john1hsu/communication-graph/id/apology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/service-recovery> .
   <https://github.com/john1hsu/communication-graph/id/apology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/social-accounts> .
   <https://github.com/john1hsu/communication-graph/id/apology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> .
+  <https://github.com/john1hsu/communication-graph/id/apology> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/apology> <https://github.com/john1hsu/communication-graph/ontology#benefitsFrom> <https://github.com/john1hsu/communication-graph/id/social-accounts> .
   <https://github.com/john1hsu/communication-graph/id/apology> <https://github.com/john1hsu/communication-graph/ontology#complements> <https://github.com/john1hsu/communication-graph/id/penance-and-restitution> .
   <https://github.com/john1hsu/communication-graph/id/apology> <https://github.com/john1hsu/communication-graph/ontology#complements> <https://github.com/john1hsu/communication-graph/id/service-recovery> .
@@ -41603,10 +41687,12 @@
   <https://github.com/john1hsu/communication-graph/id/crisis-communication> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/risk-communication> .
   <https://github.com/john1hsu/communication-graph/id/crisis-communication> <http://www.w3.org/2004/02/skos/core#broaderTransitive> <https://github.com/john1hsu/communication-graph/id/social-sciences> .
   <https://github.com/john1hsu/communication-graph/id/crisis-communication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> .
+  <https://github.com/john1hsu/communication-graph/id/crisis-communication> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/crisis-communication> <https://github.com/john1hsu/communication-graph/ontology#benefitsFrom> <https://github.com/john1hsu/communication-graph/id/communicating-uncertainty> .
   <https://github.com/john1hsu/communication-graph/id/crisis-communication> <https://github.com/john1hsu/communication-graph/ontology#benefitsFrom> <https://github.com/john1hsu/communication-graph/id/denial> .
   <https://github.com/john1hsu/communication-graph/id/crisis-communication> <https://github.com/john1hsu/communication-graph/ontology#benefitsFrom> <https://github.com/john1hsu/communication-graph/id/inoculation-theory> .
   <https://github.com/john1hsu/communication-graph/id/crisis-communication> <https://github.com/john1hsu/communication-graph/ontology#benefitsFrom> <https://github.com/john1hsu/communication-graph/id/passive-voice> .
+  <https://github.com/john1hsu/communication-graph/id/crisis-communication> <https://github.com/john1hsu/communication-graph/ontology#influencedBy> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/crisis-communication> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> .
   <https://github.com/john1hsu/communication-graph/id/cross-cultural-training/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/cross-cultural-training/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -41990,6 +42076,7 @@
   <https://github.com/john1hsu/communication-graph/id/denial> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/mea-culpa> .
   <https://github.com/john1hsu/communication-graph/id/denial> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> .
   <https://github.com/john1hsu/communication-graph/id/denial> <https://github.com/john1hsu/communication-graph/ontology#contrastsWith> <https://github.com/john1hsu/communication-graph/id/trust-repair> .
+  <https://github.com/john1hsu/communication-graph/id/denial> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/denisi-kluger-2000> <https://github.com/john1hsu/communication-graph/ontology#challenges> <https://github.com/john1hsu/communication-graph/id/360-degree-feedback> .
   <https://github.com/john1hsu/communication-graph/id/dennis-gioia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/dennis-gioia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .
@@ -42918,6 +43005,7 @@
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/register-and-tone> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/saying-no> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/subjective-value> .
+  <https://github.com/john1hsu/communication-graph/id/face-and-facework> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <https://github.com/john1hsu/communication-graph/ontology#complements> <https://github.com/john1hsu/communication-graph/id/impression-management> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <https://github.com/john1hsu/communication-graph/ontology#complements> <https://github.com/john1hsu/communication-graph/id/subjective-value> .
   <https://github.com/john1hsu/communication-graph/id/face-and-facework> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/direct-vs-indirect-feedback> .
@@ -44289,6 +44377,7 @@
   <https://github.com/john1hsu/communication-graph/id/illusion-of-transparency> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/thomas-gilovich> .
   <https://github.com/john1hsu/communication-graph/id/illusion-of-transparency> <https://github.com/john1hsu/communication-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/communication-graph/id/gilovich-savitsky-medvec-1998> .
   <https://github.com/john1hsu/communication-graph/id/illusion-of-transparency> <https://github.com/john1hsu/communication-graph/ontology#prerequisiteOf> <https://github.com/john1hsu/communication-graph/id/macinnis-mackinnon-macintyre-2010> .
+  <https://github.com/john1hsu/communication-graph/id/image-repair-theory> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/implementation-intentions> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/meeting-recaps> .
   <https://github.com/john1hsu/communication-graph/id/implicit-voice-theories> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/elizabeth-wolfe-morrison> .
   <https://github.com/john1hsu/communication-graph/id/implicit-voice-theories> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/employee-silence> .
@@ -44302,6 +44391,7 @@
   <https://github.com/john1hsu/communication-graph/id/impression-management> <http://www.w3.org/2004/02/skos/core#narrowerTransitive> <https://github.com/john1hsu/communication-graph/id/executive-presence> .
   <https://github.com/john1hsu/communication-graph/id/impression-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/job-interview> .
   <https://github.com/john1hsu/communication-graph/id/impression-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/primacy-and-recency-effects> .
+  <https://github.com/john1hsu/communication-graph/id/impression-management> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/impression-management> <https://github.com/john1hsu/communication-graph/ontology#contrastsWith> <https://github.com/john1hsu/communication-graph/id/self-disclosure> .
   <https://github.com/john1hsu/communication-graph/id/impression-management> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/issue-selling> .
   <https://github.com/john1hsu/communication-graph/id/improved-tactical-engagement-simulation-training-techniques> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -47063,6 +47153,7 @@
   <https://github.com/john1hsu/communication-graph/id/persuasion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/public-speaking> .
   <https://github.com/john1hsu/communication-graph/id/persuasion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/rhetoric> .
   <https://github.com/john1hsu/communication-graph/id/persuasion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/social-psychology> .
+  <https://github.com/john1hsu/communication-graph/id/persuasion> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/persuasion> <https://github.com/john1hsu/communication-graph/ontology#developedBy> <https://github.com/john1hsu/communication-graph/id/gain-loss-framing> .
   <https://github.com/john1hsu/communication-graph/id/persuasion> <https://github.com/john1hsu/communication-graph/ontology#developedBy> <https://github.com/john1hsu/communication-graph/id/refutational-two-sided-messages> .
   <https://github.com/john1hsu/communication-graph/id/persuasion> <https://github.com/john1hsu/communication-graph/ontology#underminedBy> <https://github.com/john1hsu/communication-graph/id/psychological-reactance> .
@@ -48619,6 +48710,7 @@
   <https://github.com/john1hsu/communication-graph/id/situation-behavior-impact> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/radical-candor> .
   <https://github.com/john1hsu/communication-graph/id/situation-behavior-impact> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/wisniewski-zierer-hattie-2020> .
   <https://github.com/john1hsu/communication-graph/id/situational-crisis-communication-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> .
+  <https://github.com/john1hsu/communication-graph/id/situational-crisis-communication-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/situational-crisis-communication-theory> <https://github.com/john1hsu/communication-graph/ontology#explains> <https://github.com/john1hsu/communication-graph/id/crisis-communication> .
   <https://github.com/john1hsu/communication-graph/id/situational-crisis-communication-theory> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> .
   <https://github.com/john1hsu/communication-graph/id/sleeper-effect> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/credibility> .
@@ -48695,6 +48787,7 @@
   <https://github.com/john1hsu/communication-graph/id/social-accounts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/mea-culpa> .
   <https://github.com/john1hsu/communication-graph/id/social-accounts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/penance-and-restitution> .
   <https://github.com/john1hsu/communication-graph/id/social-accounts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/spikes-protocol> .
+  <https://github.com/john1hsu/communication-graph/id/social-accounts> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/social-accounts> <https://github.com/john1hsu/communication-graph/ontology#contrastsWith> <https://github.com/john1hsu/communication-graph/id/denial> .
   <https://github.com/john1hsu/communication-graph/id/social-accounts> <https://github.com/john1hsu/communication-graph/ontology#contrastsWith> <https://github.com/john1hsu/communication-graph/id/mea-culpa> .
   <https://github.com/john1hsu/communication-graph/id/social-anxiety/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -49760,6 +49853,7 @@
   <https://github.com/john1hsu/communication-graph/id/trust-repair> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/crisis-communication> .
   <https://github.com/john1hsu/communication-graph/id/trust-repair> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/realistic-merger-preview> .
   <https://github.com/john1hsu/communication-graph/id/trust-repair> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> .
+  <https://github.com/john1hsu/communication-graph/id/trust-repair> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/trust-repair> <https://github.com/john1hsu/communication-graph/ontology#benefitsFrom> <https://github.com/john1hsu/communication-graph/id/penance-and-restitution> .
   <https://github.com/john1hsu/communication-graph/id/trusted-advisor/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/trusted-advisor/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -50018,6 +50112,7 @@
   <https://github.com/john1hsu/communication-graph/id/w-charles-redding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .
   <https://github.com/john1hsu/communication-graph/id/w-charles-redding> <https://github.com/john1hsu/communication-graph/ontology#introduced> <https://github.com/john1hsu/communication-graph/id/organizational-communication> .
   <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
+  <https://github.com/john1hsu/communication-graph/id/w-timothy-coombs> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/william-l-benoit> .
   <https://github.com/john1hsu/communication-graph/id/wait-time/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/wait-time/check/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/wait-time/check/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
@@ -50126,6 +50221,7 @@
   <https://github.com/john1hsu/communication-graph/id/william-james> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/william-james> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .
   <https://github.com/john1hsu/communication-graph/id/william-james> <https://github.com/john1hsu/communication-graph/ontology#introduced> <https://github.com/john1hsu/communication-graph/id/psychology> .
+  <https://github.com/john1hsu/communication-graph/id/william-l-benoit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/william-labov> <https://github.com/john1hsu/communication-graph/ontology#influenced> <https://github.com/john1hsu/communication-graph/id/sociolinguistics> .
   <https://github.com/john1hsu/communication-graph/id/william-r-miller> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Entity> .
   <https://github.com/john1hsu/communication-graph/id/william-r-miller> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Person> .

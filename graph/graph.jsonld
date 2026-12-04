@@ -35246,6 +35246,92 @@
    ]
   },
   {
+   "@id": "cm:william-l-benoit",
+   "@type": "cmo:Person",
+   "cmo:authored": {
+    "@id": "cm:accounts-excuses-and-apologies"
+   },
+   "cmo:domain": "thinkers-and-works",
+   "cmo:evidenceStatus": "historical",
+   "cmo:file": "articles/thinkers-and-works/william-l-benoit.md",
+   "cmo:influenced": {
+    "@id": "cm:crisis-communication"
+   },
+   "cmo:introduced": [
+    {
+     "@id": "cm:denial"
+    },
+    {
+     "@id": "cm:image-repair-theory"
+    }
+   ],
+   "cmo:level": "introductory",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6"
+    }
+   ],
+   "rdfs:label": "William L. Benoit",
+   "skos:altLabel": [
+    "Bill Benoit",
+    "W. L. Benoit",
+    "William Benoit"
+   ],
+   "skos:definition": "American communication scholar who developed image repair theory (first published as image restoration theory), a typology of the messages people and organizations use to defend a damaged reputation - denial, evading responsibility, reducing offensiveness, corrective action and mortification - set out in his book Accounts, Excuses, and Apologies.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/thinkers-and-works"
+   },
+   "skos:prefLabel": "William L. Benoit",
+   "skos:related": [
+    {
+     "@id": "cm:apology"
+    },
+    {
+     "@id": "cm:crisis-communication"
+    },
+    {
+     "@id": "cm:face-and-facework"
+    },
+    {
+     "@id": "cm:impression-management"
+    },
+    {
+     "@id": "cm:persuasion"
+    },
+    {
+     "@id": "cm:situational-crisis-communication-theory"
+    },
+    {
+     "@id": "cm:social-accounts"
+    },
+    {
+     "@id": "cm:trust-repair"
+    },
+    {
+     "@id": "cm:w-timothy-coombs"
+    }
+   ]
+  },
+  {
    "@id": "cm:william-strunk-jr",
    "@type": "cmo:Person",
    "cmo:authored": {
@@ -82201,6 +82287,90 @@
    "dcterms:title": "The Listener Sets the Tone: High-Quality Listening Increases Attitude Clarity and Behavior-Intention Consequences",
    "schema:url": {
     "@id": "https://cris.huji.ac.il/en/publications/the-listener-sets-the-tone-high-quality-listening-increases-attit/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Benoit, W. L., Public Relations Review 23(2), 177-186, 1997 (reprint hosted by the University of Oklahoma Department of Communication)",
+   "dcterms:title": "Image repair discourse and crisis communication",
+   "schema:url": {
+    "@id": "https://www.ou.edu/deptcomm/dodjcc/groups/98A1/Benoit.htm"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Benoit, W. L., State University of New York Press, 2024 (publisher excerpt)",
+   "dcterms:title": "Image Repair Theory Extended (chapter 1 excerpt of Accounts, Excuses, and Apologies)",
+   "schema:url": {
+    "@id": "https://sunypress.edu/content/download/900818/7664234/version/1/file/9781438496078_excerpt.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Benoit, W. L., State University of New York Press, 2024 (Project MUSE book record)",
+   "dcterms:title": "Accounts, Excuses, and Apologies: Image Repair Theory Extended",
+   "schema:url": {
+    "@id": "https://muse.jhu.edu/book/133869"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Department of Communication, University of Missouri",
+   "dcterms:title": "William L. Benoit (faculty profile)",
+   "schema:url": {
+    "@id": "https://communication.missouri.edu/node/258"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Kim, S., Avery, E. J. & Lariscy, R. W., Public Relations Review 35, 446-448, 2009, doi:10.1016/j.pubrev.2009.08.002 (author copy, Chinese University of Hong Kong)",
+   "dcterms:title": "Are crisis communicators practicing what we preach?: An evaluation of crisis response strategy analyzed in public relations research from 1991 to 2009",
+   "schema:url": {
+    "@id": "https://www.com.cuhk.edu.hk/publication/sora-journal-2009-crisis.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/william-l-benoit/s6",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-04"
+   },
+   "dcterms:publisher": "Ferguson, D. P., Wallace, J. D. & Chandler, R. C., Public Relations Journal 6(1), Public Relations Society of America, 2012 (CORE open-access copy)",
+   "dcterms:title": "Rehabilitating Your Organization's Image: Public Relations Professionals' Perceptions of the Effectiveness and Ethicality of Image Repair Strategies in Crisis Situations",
+   "schema:url": {
+    "@id": "https://core.ac.uk/download/201836452.pdf"
    }
   },
   {

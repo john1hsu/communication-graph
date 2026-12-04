@@ -40056,6 +40056,95 @@
   ]
  },
  {
+  "id": "cm:william-l-benoit",
+  "title": "William L. Benoit",
+  "aliases": [
+   "Bill Benoit",
+   "William Benoit",
+   "W. L. Benoit"
+  ],
+  "type": "Person",
+  "domain": "thinkers-and-works",
+  "level": "introductory",
+  "evidenceStatus": "historical",
+  "file": "articles/thinkers-and-works/william-l-benoit.md",
+  "created": "2026-12-04",
+  "summary": "American communication scholar who developed image repair theory (first published as image restoration theory), a typology of the messages people and organizations use to defend a damaged reputation - denial, evading responsibility, reducing offensiveness, corrective action and mortification - set out in his book Accounts, Excuses, and Apologies.",
+  "edges": [
+   {
+    "predicate": "skos:related",
+    "object": "cm:crisis-communication"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:apology"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:social-accounts"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:trust-repair"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:w-timothy-coombs"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:situational-crisis-communication-theory"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:impression-management"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:face-and-facework"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:persuasion"
+   },
+   {
+    "predicate": "cmo:introduced",
+    "object": "cm:image-repair-theory",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:introduced",
+    "object": "cm:denial",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:authored",
+    "object": "cm:accounts-excuses-and-apologies",
+    "source": "s3",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:influenced",
+    "object": "cm:crisis-communication",
+    "source": "s5",
+    "confidence": "high"
+   }
+  ],
+  "selfCheck": [],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://www.ou.edu/deptcomm/dodjcc/groups/98A1/Benoit.htm",
+   "https://sunypress.edu/content/download/900818/7664234/version/1/file/9781438496078_excerpt.pdf",
+   "https://muse.jhu.edu/book/133869",
+   "https://communication.missouri.edu/node/258",
+   "https://www.com.cuhk.edu.hk/publication/sora-journal-2009-crisis.pdf",
+   "https://core.ac.uk/download/201836452.pdf"
+  ]
+ },
+ {
   "id": "cm:william-strunk-jr",
   "title": "William Strunk Jr.",
   "aliases": [
