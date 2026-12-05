@@ -30803,6 +30803,96 @@
    ]
   },
   {
+   "@id": "cm:situational-crisis-communication-theory",
+   "@type": "cmo:Theory",
+   "cmo:appliedIn": {
+    "@id": "cm:crisis-communication"
+   },
+   "cmo:challengedBy": {
+    "@id": "cm:claeys-cauberghe-vyncke-2010"
+   },
+   "cmo:contrastsWith": {
+    "@id": "cm:image-repair-theory"
+   },
+   "cmo:demonstratedBy": {
+    "@id": "cm:coombs-holladay-2002"
+   },
+   "cmo:domain": "executive-and-client-communication",
+   "cmo:evidenceStatus": "mixed",
+   "cmo:explainedBy": {
+    "@id": "cm:attribution-theory"
+   },
+   "cmo:file": "articles/executive-and-client-communication/situational-crisis-communication-theory.md",
+   "cmo:introducedBy": {
+    "@id": "cm:w-timothy-coombs"
+   },
+   "cmo:level": "intermediate",
+   "cmo:supportedBy": {
+    "@id": "cm:ma-zhan-2016"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s5"
+    }
+   ],
+   "rdfs:label": "Situational crisis communication theory",
+   "skos:altLabel": [
+    "Coombs's crisis response theory",
+    "SCCT",
+    "situational crisis communication"
+   ],
+   "skos:broader": {
+    "@id": "cm:crisis-communication"
+   },
+   "skos:definition": "An attribution-based theory of crisis response, developed by W. Timothy Coombs, which holds that the reputational threat of a crisis depends on how much responsibility stakeholders assign the organization (shaped by crisis type, crisis history and prior reputation), and that the response should match that threat: safety and adjusting information first, then denial, diminish or rebuild strategies as responsibility rises.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/executive-and-client-communication"
+   },
+   "skos:prefLabel": "Situational crisis communication theory",
+   "skos:related": [
+    {
+     "@id": "cm:apology"
+    },
+    {
+     "@id": "cm:delivering-bad-news"
+    },
+    {
+     "@id": "cm:denial"
+    },
+    {
+     "@id": "cm:image-repair-theory"
+    },
+    {
+     "@id": "cm:public-relations"
+    },
+    {
+     "@id": "cm:stealing-thunder"
+    },
+    {
+     "@id": "cm:trust-repair"
+    },
+    {
+     "@id": "cm:william-l-benoit"
+    }
+   ]
+  },
+  {
    "@id": "cm:slide-design",
    "@type": "cmo:Skill",
    "cmo:addresses": [
@@ -78465,6 +78555,76 @@
    "dcterms:title": "Feedback That Works for Nonprofit Organizations - Delivering Effective Feedback",
    "schema:url": {
     "@id": "https://www.oreilly.com/library/view/feedback-that-works/9781604911732/xhtml/09_Chapter02.xhtml"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Coombs, W. T., Corporate Reputation Review 10(3), 163-176, 2007, doi:10.1057/palgrave.crr.1550049 (Springer)",
+   "dcterms:title": "Protecting Organization Reputations During a Crisis: The Development and Application of Situational Crisis Communication Theory",
+   "schema:url": {
+    "@id": "https://link.springer.com/article/10.1057/palgrave.crr.1550049"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Coombs, W. T. & Holladay, S. J., Management Communication Quarterly 16(2), 165-186, 2002, doi:10.1177/089331802237233 (SAGE copy)",
+   "dcterms:title": "Helping Crisis Managers Protect Reputational Assets: Initial Tests of the Situational Crisis Communication Theory",
+   "schema:url": {
+    "@id": "https://staticssl.sagepub.com/sites/default/files/Coombs.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Claeys, A.-S., Cauberghe, V. & Vyncke, P., Ghent University (author manuscript, Ghent University Academic Bibliography via CORE)",
+   "dcterms:title": "How personality traits affect crisis perceptions: An experimental test of the use of crisis response strategies and the moderating effects of locus of control",
+   "schema:url": {
+    "@id": "https://core.ac.uk/download/55688835.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Nöhammer, E., Schorn, R. & Becker, N., Corporate Reputation Review, 2022, doi:10.1057/s41299-022-00156-6 (PubMed Central)",
+   "dcterms:title": "Optimizing the Organizational Crisis Communication Portfolio",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9803896"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/situational-crisis-communication-theory/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-05"
+   },
+   "dcterms:publisher": "Chon, M.-G., Kim, J.-N. & Tam, L., International Journal of Communication 16, 2103-2125, 2022",
+   "dcterms:title": "From Messaging to Behavioral Strategy: Constructing a Model of Relationship- and Action-Focused Crisis Communication Principles",
+   "schema:url": {
+    "@id": "https://ijoc.org/index.php/ijoc/article/download/18185/3751"
    }
   },
   {

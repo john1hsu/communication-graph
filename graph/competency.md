@@ -89,14 +89,14 @@ _For each situation, channel or format, which techniques apply or give it struct
 | `cm:crisis-communication` | `cm:denial` |
 | `cm:crisis-communication` | `cm:inoculation-theory` |
 | `cm:crisis-communication` | `cm:passive-voice` |
+| `cm:crisis-communication` | `cm:situational-crisis-communication-theory` |
 | `cm:cross-functional-collaboration` | `cm:influence-without-authority` |
 | `cm:cross-functional-collaboration` | `cm:persuasion` |
 | `cm:delivering-bad-news` | `cm:message-structure` |
 | `cm:delivering-bad-news` | `cm:social-accounts` |
 | `cm:delivering-bad-news` | `cm:spikes-protocol` |
-| `cm:difficult-conversation` | `cm:active-listening` |
 
-…and 196 more.
+…and 197 more.
 
 ## Myths and contested advice
 
@@ -135,7 +135,7 @@ _Which pieces of communication advice are contested, mixed or failed to replicat
 | `cm:reading-lies-from-body-language` | contested | `cm:depaulo-et-al-2003` |
 | `cm:reading-lies-from-body-language` | contested | `cm:hartwig-bond-2011` |
 
-…and 260 more.
+…and 261 more.
 
 ## Concepts with no recorded origin (gap)
 

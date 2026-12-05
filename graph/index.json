@@ -35047,6 +35047,112 @@
   ]
  },
  {
+  "id": "cm:situational-crisis-communication-theory",
+  "title": "Situational crisis communication theory",
+  "aliases": [
+   "SCCT",
+   "Coombs's crisis response theory",
+   "situational crisis communication"
+  ],
+  "type": "Theory",
+  "domain": "executive-and-client-communication",
+  "level": "intermediate",
+  "evidenceStatus": "mixed",
+  "file": "articles/executive-and-client-communication/situational-crisis-communication-theory.md",
+  "created": "2026-12-05",
+  "summary": "An attribution-based theory of crisis response, developed by W. Timothy Coombs, which holds that the reputational threat of a crisis depends on how much responsibility stakeholders assign the organization (shaped by crisis type, crisis history and prior reputation), and that the response should match that threat: safety and adjusting information first, then denial, diminish or rebuild strategies as responsibility rises.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "cm:crisis-communication"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:apology"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:denial"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:trust-repair"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:stealing-thunder"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:image-repair-theory"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:william-l-benoit"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:public-relations"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:delivering-bad-news"
+   },
+   {
+    "predicate": "cmo:introducedBy",
+    "object": "cm:w-timothy-coombs",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:explainedBy",
+    "object": "cm:attribution-theory",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:demonstratedBy",
+    "object": "cm:coombs-holladay-2002",
+    "source": "s2",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:challengedBy",
+    "object": "cm:claeys-cauberghe-vyncke-2010",
+    "source": "s3",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:supportedBy",
+    "object": "cm:ma-zhan-2016",
+    "source": "s4",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:contrastsWith",
+    "object": "cm:image-repair-theory",
+    "source": "s1",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:appliedIn",
+    "object": "cm:crisis-communication",
+    "source": "s1",
+    "confidence": "high"
+   }
+  ],
+  "selfCheck": [],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://link.springer.com/article/10.1057/palgrave.crr.1550049",
+   "https://staticssl.sagepub.com/sites/default/files/Coombs.pdf",
+   "https://core.ac.uk/download/55688835.pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9803896",
+   "https://ijoc.org/index.php/ijoc/article/download/18185/3751"
+  ]
+ },
+ {
   "id": "cm:slide-design",
   "title": "Slide design",
   "aliases": [
