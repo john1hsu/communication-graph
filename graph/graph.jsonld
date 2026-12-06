@@ -12380,6 +12380,95 @@
    ]
   },
   {
+   "@id": "cm:extended-parallel-process-model",
+   "@type": "cmo:Theory",
+   "cmo:appliedIn": {
+    "@id": "cm:security-awareness-communication"
+   },
+   "cmo:causes": {
+    "@id": "cm:defensiveness"
+   },
+   "cmo:challengedBy": {
+    "@id": "cm:tannenbaum-et-al-2015"
+   },
+   "cmo:domain": "persuasion-and-influence",
+   "cmo:evidenceStatus": "mixed",
+   "cmo:file": "articles/persuasion-and-influence/extended-parallel-process-model.md",
+   "cmo:introducedBy": {
+    "@id": "cm:kim-witte"
+   },
+   "cmo:level": "intermediate",
+   "cmo:supportedBy": [
+    {
+     "@id": "cm:lowry-et-al-2023"
+    },
+    {
+     "@id": "cm:witte-allen-2000"
+    }
+   ],
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s5"
+    }
+   ],
+   "rdfs:label": "Extended parallel process model",
+   "skos:altLabel": [
+    "EPPM",
+    "Witte's fear appeal model",
+    "threat and efficacy model of fear appeals"
+   ],
+   "skos:broader": {
+    "@id": "cm:persuasion"
+   },
+   "skos:definition": "Kim Witte's 1992 theory of fear appeals: a warning changes behaviour when people judge the threat both serious and relevant to them and also believe the recommended action works and that they can do it; when threat outruns efficacy, people manage their fear by tuning the message out.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/persuasion-and-influence"
+   },
+   "skos:prefLabel": "Extended parallel process model",
+   "skos:related": [
+    {
+     "@id": "cm:change-communication"
+    },
+    {
+     "@id": "cm:crisis-communication"
+    },
+    {
+     "@id": "cm:elaboration-likelihood-model"
+    },
+    {
+     "@id": "cm:gain-loss-framing"
+    },
+    {
+     "@id": "cm:psychological-reactance"
+    },
+    {
+     "@id": "cm:rhetorical-appeals"
+    },
+    {
+     "@id": "cm:risk-numbers-as-natural-frequencies"
+    },
+    {
+     "@id": "cm:self-efficacy"
+    }
+   ]
+  },
+  {
    "@id": "cm:eye-contact",
    "@type": "cmo:Skill",
    "cmo:appliedIn": {
@@ -62707,6 +62796,76 @@
    "dcterms:title": "Strategies people employ for regulating emotions affect memory for event, according to a new study",
    "schema:url": {
     "@id": "https://www.apa.org/news/press/releases/2000/09/emotion-memory"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Tannenbaum, M. B., Hepler, J., Zimmerman, R. S., Saul, L., Jacobs, S., Wilson, K. & Albarracín, D., Psychological Bulletin 141(6), 1178-1204, 2015 (PubMed Central)",
+   "dcterms:title": "Appealing to fear: A meta-analysis of fear appeal effectiveness and theories",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5789790"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Witte, K. & Allen, M., Health Education & Behavior 27(5), 591-615, 2000 (PubMed abstract)",
+   "dcterms:title": "A meta-analysis of fear appeals: implications for effective public health campaigns",
+   "schema:url": {
+    "@id": "https://pubmed.ncbi.nlm.nih.gov/11009129/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "American Psychological Association press release, 22 October 2015",
+   "dcterms:title": "Fear-Based Appeals Effective at Changing Attitudes, Behaviors After All",
+   "schema:url": {
+    "@id": "https://www.apa.org/news/press/releases/2015/10/fear-based-appeals"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Lowry, P. B., Moody, G. D., Parameswaran, S. & Brown, N. J., Journal of Management Information Systems, 2023 (Virginia Tech VTechWorks accepted manuscript)",
+   "dcterms:title": "Examining the differential effectiveness of fear appeals in information security management using two-stage meta-analysis",
+   "schema:url": {
+    "@id": "https://vtechworks.lib.vt.edu/handle/10919/114479"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/extended-parallel-process-model/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-06"
+   },
+   "dcterms:publisher": "Worthington, A. K., open textbook, 2021 (Pressbooks)",
+   "dcterms:title": "Fear Appeals: The Extended Parallel Process Model (chapter 10 of Persuasion Theory in Action)",
+   "schema:url": {
+    "@id": "https://ua.pressbooks.pub/persuasiontheoryinaction/chapter/fear-appeals-the-extended-parallel-process-model/"
    }
   },
   {
