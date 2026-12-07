@@ -31325,6 +31325,30 @@
 <https://github.com/john1hsu/communication-graph/id/source/wall-of-text/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
 <https://github.com/john1hsu/communication-graph/id/source/wall-of-text/s6> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "news" .
 <https://github.com/john1hsu/communication-graph/id/source/wall-of-text/s6> <https://schema.org/url> <https://news.harvard.edu/gazette/story/2023/10/tips-on-how-to-connect-with-people-who-dont-have-time-to-read> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s1> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s1> <http://purl.org/dc/terms/publisher> "Jeff Weiss & Jonathan Hughes, Harvard Business Review 83(3), March 2005 (publisher's article page)" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s1> <http://purl.org/dc/terms/title> "Want Collaboration? Accept - and Actively Manage - Conflict" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s1> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s1> <https://schema.org/url> <https://hbr.org/2005/03/want-collaboration-accept-and-actively-manage-conflict> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s2> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s2> <http://purl.org/dc/terms/publisher> "EBSCO research database record (Harvard Business Review reprint, vol. 103, June 2025, p. 104)" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s2> <http://purl.org/dc/terms/title> "Want Collaboration? Accept and Actively Manage Conflict" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s2> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "institutional" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s2> <https://schema.org/url> <https://www.ebsco.com/articles/diplomacy-and-international-relations/74b7c459-a5d5-5739-b8a1-bba40c10697c/want-collaboration-accept-and-actively-manage-conflict> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s3> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s3> <http://purl.org/dc/terms/publisher> "Ryan J. Haumschild, John B. Hertig & Robert J. Weber, Hospital Pharmacy 50(6), 543-549, 2015, doi:10.1310/hpj5006-543 (PubMed Central)" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s3> <http://purl.org/dc/terms/title> "Managing Conflict: A Guide for the Pharmacy Manager" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s3> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s3> <https://schema.org/url> <https://pmc.ncbi.nlm.nih.gov/articles/PMC4568116/> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s4> <http://purl.org/dc/terms/date> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s4> <http://purl.org/dc/terms/publisher> "Jonathan Hughes & Jeff Weiss, Harvard Business Review article summary (Vantage Partners)" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s4> <http://purl.org/dc/terms/title> "Simple Rules for Making Alliances Work" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "institutional" .
+<https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s4> <https://schema.org/url> <https://vantagepartners.com/insights/simple-rules-for-making-alliances-work> .
 <https://github.com/john1hsu/communication-graph/id/source/weger-et-al-2014/s1> <http://purl.org/dc/terms/date> "2026-11-04"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/communication-graph/id/source/weger-et-al-2014/s1> <http://purl.org/dc/terms/publisher> "Weger, Castle Bell, Minei & Robinson, International Journal of Listening 28(1), 13-31 (2014), doi:10.1080/10904018.2013.813234 (Taylor & Francis full text)" .
 <https://github.com/john1hsu/communication-graph/id/source/weger-et-al-2014/s1> <http://purl.org/dc/terms/title> "The Relative Effectiveness of Active Listening in Initial Interactions" .
@@ -33838,6 +33862,34 @@
 <https://github.com/john1hsu/communication-graph/id/wall-of-text> <https://github.com/john1hsu/communication-graph/ontology#level> "introductory" .
 <https://github.com/john1hsu/communication-graph/id/wall-of-text> <https://github.com/john1hsu/communication-graph/ontology#supportedBy> <https://github.com/john1hsu/communication-graph/id/lorch-lorch-1996> .
 <https://github.com/john1hsu/communication-graph/id/wall-of-text> <https://github.com/john1hsu/communication-graph/ontology#undermines> <https://github.com/john1hsu/communication-graph/id/clarity> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://purl.org/dc/terms/created> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Work> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2000/01/rdf-schema#label> "Want Collaboration? Accept - and Actively Manage - Conflict" .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#altLabel> "Want Collaboration?" .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#altLabel> "Weiss & Hughes 2005" .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#altLabel> "Weiss and Hughes (2005)" .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#altLabel> "six strategies for managing collaboration conflict" .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/communication-graph/id/conflict-resolution> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#definition> "Jeff Weiss and Jonathan Hughes's March 2005 Harvard Business Review article arguing that cross-unit collaboration fails because organisations try to suppress conflict instead of managing it, and proposing six strategies - a common resolution method, trade-off criteria, escalation as a coaching moment, required joint escalation, direct resolution between the managers who receive an escalation, and a transparent escalation process." .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/communication-graph/id/scheme/thinkers-and-works> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#prefLabel> "Want Collaboration? Accept - and Actively Manage - Conflict" .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/coaching> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/cross-functional-collaboration> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/escalation-communication> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/interpersonal-conflict> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/managing-up> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/thomas-kilmann-conflict-modes> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s1> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s2> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s3> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s4> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <https://github.com/john1hsu/communication-graph/ontology#authoredBy> <https://github.com/john1hsu/communication-graph/id/jeff-weiss> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <https://github.com/john1hsu/communication-graph/ontology#authoredBy> <https://github.com/john1hsu/communication-graph/id/jonathan-hughes> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <https://github.com/john1hsu/communication-graph/ontology#domain> "thinkers-and-works" .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <https://github.com/john1hsu/communication-graph/ontology#evidenceStatus> "historical" .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/thinkers-and-works/want-collaboration.md" .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <https://github.com/john1hsu/communication-graph/ontology#introduces> <https://github.com/john1hsu/communication-graph/id/escalation-communication> .
+<https://github.com/john1hsu/communication-graph/id/want-collaboration> <https://github.com/john1hsu/communication-graph/ontology#level> "intermediate" .
 <https://github.com/john1hsu/communication-graph/id/weger-et-al-2014> <http://purl.org/dc/terms/created> "2026-11-04"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/communication-graph/id/weger-et-al-2014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Study> .
 <https://github.com/john1hsu/communication-graph/id/weger-et-al-2014> <http://www.w3.org/2000/01/rdf-schema#label> "The Relative Effectiveness of Active Listening in Initial Interactions" .

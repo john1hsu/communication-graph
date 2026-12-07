@@ -35351,6 +35351,78 @@
    ]
   },
   {
+   "@id": "cm:want-collaboration",
+   "@type": "cmo:Work",
+   "cmo:authoredBy": [
+    {
+     "@id": "cm:jeff-weiss"
+    },
+    {
+     "@id": "cm:jonathan-hughes"
+    }
+   ],
+   "cmo:domain": "thinkers-and-works",
+   "cmo:evidenceStatus": "historical",
+   "cmo:file": "articles/thinkers-and-works/want-collaboration.md",
+   "cmo:introduces": {
+    "@id": "cm:escalation-communication"
+   },
+   "cmo:level": "intermediate",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s4"
+    }
+   ],
+   "rdfs:label": "Want Collaboration? Accept - and Actively Manage - Conflict",
+   "skos:altLabel": [
+    "Want Collaboration?",
+    "Weiss & Hughes 2005",
+    "Weiss and Hughes (2005)",
+    "six strategies for managing collaboration conflict"
+   ],
+   "skos:broader": {
+    "@id": "cm:conflict-resolution"
+   },
+   "skos:definition": "Jeff Weiss and Jonathan Hughes's March 2005 Harvard Business Review article arguing that cross-unit collaboration fails because organisations try to suppress conflict instead of managing it, and proposing six strategies - a common resolution method, trade-off criteria, escalation as a coaching moment, required joint escalation, direct resolution between the managers who receive an escalation, and a transparent escalation process.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/thinkers-and-works"
+   },
+   "skos:prefLabel": "Want Collaboration? Accept - and Actively Manage - Conflict",
+   "skos:related": [
+    {
+     "@id": "cm:coaching"
+    },
+    {
+     "@id": "cm:cross-functional-collaboration"
+    },
+    {
+     "@id": "cm:escalation-communication"
+    },
+    {
+     "@id": "cm:interpersonal-conflict"
+    },
+    {
+     "@id": "cm:managing-up"
+    },
+    {
+     "@id": "cm:thomas-kilmann-conflict-modes"
+    }
+   ]
+  },
+  {
    "@id": "cm:weger-et-al-2014",
    "@type": "cmo:Study",
    "cmo:contrastsWith": {
@@ -82522,6 +82594,62 @@
    "dcterms:title": "Tips on how to connect with people who don't have time to read",
    "schema:url": {
     "@id": "https://news.harvard.edu/gazette/story/2023/10/tips-on-how-to-connect-with-people-who-dont-have-time-to-read"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Jeff Weiss & Jonathan Hughes, Harvard Business Review 83(3), March 2005 (publisher's article page)",
+   "dcterms:title": "Want Collaboration? Accept - and Actively Manage - Conflict",
+   "schema:url": {
+    "@id": "https://hbr.org/2005/03/want-collaboration-accept-and-actively-manage-conflict"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "institutional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "EBSCO research database record (Harvard Business Review reprint, vol. 103, June 2025, p. 104)",
+   "dcterms:title": "Want Collaboration? Accept and Actively Manage Conflict",
+   "schema:url": {
+    "@id": "https://www.ebsco.com/articles/diplomacy-and-international-relations/74b7c459-a5d5-5739-b8a1-bba40c10697c/want-collaboration-accept-and-actively-manage-conflict"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Ryan J. Haumschild, John B. Hertig & Robert J. Weber, Hospital Pharmacy 50(6), 543-549, 2015, doi:10.1310/hpj5006-543 (PubMed Central)",
+   "dcterms:title": "Managing Conflict: A Guide for the Pharmacy Manager",
+   "schema:url": {
+    "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4568116/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/want-collaboration/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "institutional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-07"
+   },
+   "dcterms:publisher": "Jonathan Hughes & Jeff Weiss, Harvard Business Review article summary (Vantage Partners)",
+   "dcterms:title": "Simple Rules for Making Alliances Work",
+   "schema:url": {
+    "@id": "https://vantagepartners.com/insights/simple-rules-for-making-alliances-work"
    }
   },
   {
