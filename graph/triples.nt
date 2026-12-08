@@ -1088,6 +1088,40 @@
 <https://github.com/john1hsu/communication-graph/id/asynchronous-communication> <https://github.com/john1hsu/communication-graph/ontology#explainedBy> <https://github.com/john1hsu/communication-graph/id/media-synchronicity-theory> .
 <https://github.com/john1hsu/communication-graph/id/asynchronous-communication> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/digital-and-async-communication/asynchronous-communication.md" .
 <https://github.com/john1hsu/communication-graph/id/asynchronous-communication> <https://github.com/john1hsu/communication-graph/ontology#level> "introductory" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://purl.org/dc/terms/created> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Theory> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2000/01/rdf-schema#label> "Attribution theory" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "attributional theory" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "causal attribution" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "naive psychology of causes" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/communication-graph/id/social-psychology> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#definition> "A family of social-psychology theories, begun by Fritz Heider and extended by Harold Kelley and Bernard Weiner, about how people explain the causes of their own and others' behaviour - mainly as something about the person or something about the situation - and how those explanations drive blame, emotion and the response that follows." .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#inScheme> <https://github.com/john1hsu/communication-graph/id/scheme/barriers-and-psychology> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#prefLabel> "Attribution theory" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/defensiveness> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/denial> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/egocentric-bias> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/feedback> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/penance-and-restitution> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/perception-checking> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/situational-crisis-communication-theory> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/communication-graph/id/trust-repair> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s1> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s2> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s3> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s4> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s5> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s6> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#appliedIn> <https://github.com/john1hsu/communication-graph/id/crisis-communication> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#challengedBy> <https://github.com/john1hsu/communication-graph/id/malle-2006> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#domain> "barriers-and-psychology" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#evidenceStatus> "mixed" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#file> "articles/barriers-and-psychology/attribution-theory.md" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#introducedBy> <https://github.com/john1hsu/communication-graph/id/fritz-heider> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#level> "intermediate" .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#studiedIn> <https://github.com/john1hsu/communication-graph/id/industrial-organizational-psychology> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#studiedIn> <https://github.com/john1hsu/communication-graph/id/social-psychology> .
+<https://github.com/john1hsu/communication-graph/id/attribution-theory> <https://github.com/john1hsu/communication-graph/ontology#supportedBy> <https://github.com/john1hsu/communication-graph/id/rudolph-et-al-2004> .
 <https://github.com/john1hsu/communication-graph/id/audience-analysis/check/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#SelfCheckQuestion> .
 <https://github.com/john1hsu/communication-graph/id/audience-analysis/check/1> <http://www.w3.org/2000/01/rdf-schema#label> "Who will read or hear this - including people copied or forwarded to - and which of them is the one who must act?" .
 <https://github.com/john1hsu/communication-graph/id/audience-analysis/check/1> <https://github.com/john1hsu/communication-graph/ontology#questionFor> <https://github.com/john1hsu/communication-graph/id/audience-analysis> .
@@ -19007,6 +19041,42 @@
 <https://github.com/john1hsu/communication-graph/id/source/asynchronous-communication/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
 <https://github.com/john1hsu/communication-graph/id/source/asynchronous-communication/s6> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "institutional" .
 <https://github.com/john1hsu/communication-graph/id/source/asynchronous-communication/s6> <https://schema.org/url> <https://handbook.gitlab.com/handbook/company/culture/all-remote/asynchronous/> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s1> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s1> <http://purl.org/dc/terms/publisher> "Eberly, Holley, Johnson & Mitchell, Academy of Management Review 36(4), 731-753, 2011, doi:10.5465/amr.2009.0371 (author copy, University of Washington)" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s1> <http://purl.org/dc/terms/title> "Beyond Internal and External: A Dyadic Theory of Relational Attributions" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s1> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s1> <https://schema.org/url> <https://faculty.washington.edu/mdj3/Relational%20attributions.pdf> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s2> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s2> <http://purl.org/dc/terms/publisher> "Weiner, B., International Journal of Psychology 50(4), 2015, doi:10.1002/ijop.12156 (eScholarship, University of California)" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s2> <http://purl.org/dc/terms/title> "On the cross-cultural trail, searching for (non)-replication" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s2> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s2> <https://schema.org/url> <https://escholarship.org/content/qt98j250ht/qt98j250ht.pdf> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s3> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s3> <http://purl.org/dc/terms/publisher> "Encyclopedia of Social Psychology, eds. Baumeister & Vohs, SAGE, 2007, pp. 76-78, doi:10.4135/9781412956253.n43" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s3> <http://purl.org/dc/terms/title> "Attribution Theory" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s3> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s3> <https://schema.org/url> <https://sk.sagepub.com/ency/edvol/embed/socialpsychology/chpt/attribution-theory> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s4> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s4> <http://purl.org/dc/terms/publisher> "Martinko, Harvey & Dasborough, Journal of Organizational Behavior 32(1), 144-149, 2011 (University of New Hampshire record)" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s4> <http://purl.org/dc/terms/title> "Attribution theory in the organizational sciences: A case of unrealized potential" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s4> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s4> <https://schema.org/url> <https://findscholars.unh.edu/display/publication345819> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s5> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s5> <http://purl.org/dc/terms/publisher> "Malle, B. F., Psychological Bulletin 132(6), 895-919, 2006, doi:10.1037/0033-2909.132.6.895 (library catalogue record with abstract)" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s5> <http://purl.org/dc/terms/title> "The Actor-Observer Asymmetry in Attribution: A (Surprising) Meta-Analysis" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s5> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s5> <https://schema.org/url> <https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_69016611> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s6> <http://purl.org/dc/terms/date> "2026-12-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s6> <http://purl.org/dc/terms/publisher> "Encyclopedia of Public Relations, ed. R. L. Heath, SAGE, 2005, pp. 48-49, doi:10.4135/9781412952545.n24" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s6> <http://purl.org/dc/terms/title> "Attribution Theory" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/communication-graph/ontology#Source> .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s6> <https://github.com/john1hsu/communication-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s6> <https://schema.org/url> <https://sk.sagepub.com/ency/edvol/embed/publicrelations/chpt/attribution-theory> .
 <https://github.com/john1hsu/communication-graph/id/source/audience-analysis/s1> <http://purl.org/dc/terms/date> "2026-11-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://github.com/john1hsu/communication-graph/id/source/audience-analysis/s1> <http://purl.org/dc/terms/publisher> "Purdue Online Writing Lab (Purdue University)" .
 <https://github.com/john1hsu/communication-graph/id/source/audience-analysis/s1> <http://purl.org/dc/terms/title> "Audience Analysis: Overview" .

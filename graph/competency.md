@@ -85,6 +85,7 @@ _For each situation, channel or format, which techniques apply or give it struct
 | `cm:client-communication` | `cm:working-with-interpreters` |
 | `cm:communication-plan` | `cm:raci-matrix` |
 | `cm:communication-plan` | `cm:stakeholder-mapping` |
+| `cm:crisis-communication` | `cm:attribution-theory` |
 | `cm:crisis-communication` | `cm:communicating-uncertainty` |
 | `cm:crisis-communication` | `cm:denial` |
 | `cm:crisis-communication` | `cm:inoculation-theory` |
@@ -94,9 +95,8 @@ _For each situation, channel or format, which techniques apply or give it struct
 | `cm:cross-functional-collaboration` | `cm:persuasion` |
 | `cm:delivering-bad-news` | `cm:message-structure` |
 | `cm:delivering-bad-news` | `cm:social-accounts` |
-| `cm:delivering-bad-news` | `cm:spikes-protocol` |
 
-…and 198 more.
+…and 199 more.
 
 ## Myths and contested advice
 
@@ -135,7 +135,7 @@ _Which pieces of communication advice are contested, mixed or failed to replicat
 | `cm:reading-lies-from-body-language` | contested | `cm:depaulo-et-al-2003` |
 | `cm:reading-lies-from-body-language` | contested | `cm:hartwig-bond-2011` |
 
-…and 262 more.
+…and 263 more.
 
 ## Concepts with no recorded origin (gap)
 

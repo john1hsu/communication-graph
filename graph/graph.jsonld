@@ -1766,6 +1766,98 @@
    ]
   },
   {
+   "@id": "cm:attribution-theory",
+   "@type": "cmo:Theory",
+   "cmo:appliedIn": {
+    "@id": "cm:crisis-communication"
+   },
+   "cmo:challengedBy": {
+    "@id": "cm:malle-2006"
+   },
+   "cmo:domain": "barriers-and-psychology",
+   "cmo:evidenceStatus": "mixed",
+   "cmo:file": "articles/barriers-and-psychology/attribution-theory.md",
+   "cmo:introducedBy": {
+    "@id": "cm:fritz-heider"
+   },
+   "cmo:level": "intermediate",
+   "cmo:studiedIn": [
+    {
+     "@id": "cm:industrial-organizational-psychology"
+    },
+    {
+     "@id": "cm:social-psychology"
+    }
+   ],
+   "cmo:supportedBy": {
+    "@id": "cm:rudolph-et-al-2004"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s6"
+    }
+   ],
+   "rdfs:label": "Attribution theory",
+   "skos:altLabel": [
+    "attributional theory",
+    "causal attribution",
+    "naive psychology of causes"
+   ],
+   "skos:broader": {
+    "@id": "cm:social-psychology"
+   },
+   "skos:definition": "A family of social-psychology theories, begun by Fritz Heider and extended by Harold Kelley and Bernard Weiner, about how people explain the causes of their own and others' behaviour - mainly as something about the person or something about the situation - and how those explanations drive blame, emotion and the response that follows.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/barriers-and-psychology"
+   },
+   "skos:prefLabel": "Attribution theory",
+   "skos:related": [
+    {
+     "@id": "cm:defensiveness"
+    },
+    {
+     "@id": "cm:denial"
+    },
+    {
+     "@id": "cm:egocentric-bias"
+    },
+    {
+     "@id": "cm:feedback"
+    },
+    {
+     "@id": "cm:penance-and-restitution"
+    },
+    {
+     "@id": "cm:perception-checking"
+    },
+    {
+     "@id": "cm:situational-crisis-communication-theory"
+    },
+    {
+     "@id": "cm:trust-repair"
+    }
+   ]
+  },
+  {
    "@id": "cm:audience-analysis",
    "@type": "cmo:Technique",
    "cmo:addresses": {
@@ -53852,6 +53944,90 @@
    "dcterms:title": "How to embrace asynchronous communication for remote work",
    "schema:url": {
     "@id": "https://handbook.gitlab.com/handbook/company/culture/all-remote/asynchronous/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Eberly, Holley, Johnson & Mitchell, Academy of Management Review 36(4), 731-753, 2011, doi:10.5465/amr.2009.0371 (author copy, University of Washington)",
+   "dcterms:title": "Beyond Internal and External: A Dyadic Theory of Relational Attributions",
+   "schema:url": {
+    "@id": "https://faculty.washington.edu/mdj3/Relational%20attributions.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Weiner, B., International Journal of Psychology 50(4), 2015, doi:10.1002/ijop.12156 (eScholarship, University of California)",
+   "dcterms:title": "On the cross-cultural trail, searching for (non)-replication",
+   "schema:url": {
+    "@id": "https://escholarship.org/content/qt98j250ht/qt98j250ht.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Encyclopedia of Social Psychology, eds. Baumeister & Vohs, SAGE, 2007, pp. 76-78, doi:10.4135/9781412956253.n43",
+   "dcterms:title": "Attribution Theory",
+   "schema:url": {
+    "@id": "https://sk.sagepub.com/ency/edvol/embed/socialpsychology/chpt/attribution-theory"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Martinko, Harvey & Dasborough, Journal of Organizational Behavior 32(1), 144-149, 2011 (University of New Hampshire record)",
+   "dcterms:title": "Attribution theory in the organizational sciences: A case of unrealized potential",
+   "schema:url": {
+    "@id": "https://findscholars.unh.edu/display/publication345819"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Malle, B. F., Psychological Bulletin 132(6), 895-919, 2006, doi:10.1037/0033-2909.132.6.895 (library catalogue record with abstract)",
+   "dcterms:title": "The Actor-Observer Asymmetry in Attribution: A (Surprising) Meta-Analysis",
+   "schema:url": {
+    "@id": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_69016611"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/attribution-theory/s6",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-08"
+   },
+   "dcterms:publisher": "Encyclopedia of Public Relations, ed. R. L. Heath, SAGE, 2005, pp. 48-49, doi:10.4135/9781412952545.n24",
+   "dcterms:title": "Attribution Theory",
+   "schema:url": {
+    "@id": "https://sk.sagepub.com/ency/edvol/embed/publicrelations/chpt/attribution-theory"
    }
   },
   {
