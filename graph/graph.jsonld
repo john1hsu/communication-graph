@@ -28213,6 +28213,96 @@
    ]
   },
   {
+   "@id": "cm:redundancy-principle",
+   "@type": "cmo:Principle",
+   "cmo:appliedIn": {
+    "@id": "cm:presentation"
+   },
+   "cmo:challengedBy": {
+    "@id": "cm:adesope-nesbit-2012"
+   },
+   "cmo:contrastsWith": {
+    "@id": "cm:split-attention-effect"
+   },
+   "cmo:demonstratedBy": {
+    "@id": "cm:mayer-heiser-lonn-2001"
+   },
+   "cmo:domain": "presenting-and-public-speaking",
+   "cmo:evidenceStatus": "mixed",
+   "cmo:explainedBy": [
+    {
+     "@id": "cm:cognitive-load"
+    },
+    {
+     "@id": "cm:cognitive-theory-of-multimedia-learning"
+    }
+   ],
+   "cmo:file": "articles/presenting-and-public-speaking/redundancy-principle.md",
+   "cmo:level": "intermediate",
+   "cmo:requires": {
+    "@id": "cm:slide-design"
+   },
+   "cmo:supportedBy": {
+    "@id": "cm:yue-bjork-bjork-2013"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/redundancy-principle/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/redundancy-principle/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/redundancy-principle/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/redundancy-principle/s4"
+    }
+   ],
+   "rdfs:label": "Redundancy principle",
+   "skos:altLabel": [
+    "don't read your slides aloud",
+    "narration plus identical on-screen text",
+    "redundancy effect",
+    "verbal redundancy"
+   ],
+   "skos:broader": {
+    "@id": "cm:cognitive-theory-of-multimedia-learning"
+   },
+   "skos:definition": "The multimedia-design principle that a narrated visual is usually understood better without on-screen text that repeats the spoken words. The effect is real but conditional: short key terms can help, and printed-plus-spoken words aid novices on picture-free, presenter-paced material.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/presenting-and-public-speaking"
+   },
+   "skos:prefLabel": "Redundancy principle",
+   "skos:related": [
+    {
+     "@id": "cm:assertion-evidence-slides"
+    },
+    {
+     "@id": "cm:cognitive-load"
+    },
+    {
+     "@id": "cm:coherence-principle"
+    },
+    {
+     "@id": "cm:communicating-across-languages"
+    },
+    {
+     "@id": "cm:death-by-powerpoint"
+    },
+    {
+     "@id": "cm:modality-principle"
+    },
+    {
+     "@id": "cm:slide-design"
+    }
+   ]
+  },
+  {
    "@id": "cm:refutational-two-sided-messages",
    "@type": "cmo:Technique",
    "cmo:contrastsWith": {
@@ -50190,6 +50280,38 @@
    "@type": "schema:HowToStep",
    "schema:position": 6,
    "schema:text": "Close the exchange while it is still balanced, and note one thing they told you to follow up on next time."
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/redundancy-principle/check/1",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:redundancy-principle"
+   },
+   "rdfs:label": "Is any sentence on this slide one I am about to say out loud word for word?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/redundancy-principle/check/2",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:redundancy-principle"
+   },
+   "rdfs:label": "If I keep text beside a chart or animation, is it a few key terms rather than my script?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/redundancy-principle/check/3",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:redundancy-principle"
+   },
+   "rdfs:label": "Is this audience new to the topic or listening in a second language, and is the material free of images, so that fuller printed text might actually help?"
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/redundancy-principle/check/4",
+   "@type": "cmo:SelfCheckQuestion",
+   "cmo:questionFor": {
+    "@id": "cm:redundancy-principle"
+   },
+   "rdfs:label": "Is the deck going to be presented live, or read alone later, and have I written it for that use?"
   },
   {
    "@id": "https://github.com/john1hsu/communication-graph/id/refutational-two-sided-messages/check/1",
@@ -76638,6 +76760,62 @@
    "dcterms:title": "Avoid Oversharing at Work",
    "schema:url": {
     "@id": "https://rhsmith.umd.edu/research/avoid-oversharing-work"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/redundancy-principle/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Mayer, R. E., Heiser, J. & Lonn, S., Journal of Educational Psychology 93(1), 187-198, 2001, doi:10.1037//0022-0663.93.1.187 (course copy, California State University, Sacramento)",
+   "dcterms:title": "Cognitive constraints on multimedia learning: When presenting more material results in less understanding",
+   "schema:url": {
+    "@id": "https://www.csus.edu/indiv/e/eppersonm/hist107/documents/mayer,%20heiser,%20&%20lonn%20(2001).pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/redundancy-principle/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Yue, C. L., Bjork, E. L. & Bjork, R. A., Journal of Educational Psychology 105(2), 266-277, 2013, doi:10.1037/a0031971 (UCLA Bjork Learning and Forgetting Lab copy)",
+   "dcterms:title": "Reducing verbal redundancy in multimedia learning: An undesired desirable difficulty?",
+   "schema:url": {
+    "@id": "https://sites.lifesci.ucla.edu/psych-bjorklab/wp-content/uploads/sites/13/2016/07/YueBjorkBjork2013_redundancy.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/redundancy-principle/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Adesope, O. O. & Nesbit, J. C., Journal of Educational Psychology 104(1), 250-263, 2012, doi:10.1037/a0026147 (Washington State University research exchange record)",
+   "dcterms:title": "Verbal redundancy in multimedia learning environments: A meta-analysis",
+   "schema:url": {
+    "@id": "https://rex.libraries.wsu.edu/esploro/outputs/journalArticle/Verbal-Redundancy-in-Multimedia-Learning-Environments/99900601157101842"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/redundancy-principle/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "textbook",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-09"
+   },
+   "dcterms:publisher": "Sweller, J., Ayres, P. & Kalyuga, S., Cognitive Load Theory, ch. 11, pp. 141-154, Springer, 2011",
+   "dcterms:title": "The Redundancy Effect",
+   "schema:url": {
+    "@id": "https://rd.springer.com/chapter/10.1007/978-1-4419-8126-4_11"
    }
   },
   {

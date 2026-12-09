@@ -3364,6 +3364,14 @@ Ask yourself:
 - What is the one point I need them to leave with, if everything else goes badly?
 - Afterwards, am I judging the talk by how I felt or by what the audience actually did with it?
 
+### [Redundancy principle](../articles/presenting-and-public-speaking/redundancy-principle.md) — Principle
+
+Ask yourself:
+- Is any sentence on this slide one I am about to say out loud word for word?
+- If I keep text beside a chart or animation, is it a few key terms rather than my script?
+- Is this audience new to the topic or listening in a second language, and is the material free of images, so that fuller printed text might actually help?
+- Is the deck going to be presented live, or read alone later, and have I written it for that use?
+
 ### [Rule of three](../articles/presenting-and-public-speaking/rule-of-three.md) — Technique
 
 1. List every point or reason you could make, then rank them by how much each matters to this audience's decision.
