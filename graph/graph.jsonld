@@ -27781,6 +27781,94 @@
    ]
   },
   {
+   "@id": "cm:reader-friendly-writing-1-3-25",
+   "@type": "cmo:Work",
+   "cmo:complements": {
+    "@id": "cm:plain-language"
+   },
+   "cmo:domain": "thinkers-and-works",
+   "cmo:evidenceStatus": "historical",
+   "cmo:file": "articles/thinkers-and-works/reader-friendly-writing-1-3-25.md",
+   "cmo:influenced": {
+    "@id": "cm:rosenbaum-et-al-2011"
+   },
+   "cmo:introduces": [
+    {
+     "@id": "cm:executive-summary"
+    },
+    {
+     "@id": "cm:graded-entry-format"
+    }
+   ],
+   "cmo:level": "introductory",
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s5"
+    }
+   ],
+   "rdfs:label": "Reader-Friendly Writing - 1:3:25",
+   "skos:altLabel": [
+    "1:3:25 principle",
+    "1:3:25 rule",
+    "1:3:25",
+    "CHSRF 1:3:25",
+    "one-three-twenty-five"
+   ],
+   "skos:broader": {
+    "@id": "cm:business-writing"
+   },
+   "skos:definition": "A short guide from the Canadian Health Services Research Foundation (CHSRF, about 2001) that told researchers to package every report for busy decision makers as one page of main messages, a three-page executive summary written like a news story, and no more than 25 pages of findings in plain language - a layered \"graded-entry\" format later adopted in evaluation and health-policy briefs.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/thinkers-and-works"
+   },
+   "skos:prefLabel": "Reader-Friendly Writing - 1:3:25",
+   "skos:related": [
+    {
+     "@id": "cm:audience-analysis"
+    },
+    {
+     "@id": "cm:bottom-line-up-front"
+    },
+    {
+     "@id": "cm:business-report"
+    },
+    {
+     "@id": "cm:curse-of-knowledge"
+    },
+    {
+     "@id": "cm:executive-briefing"
+    },
+    {
+     "@id": "cm:executive-summary"
+    },
+    {
+     "@id": "cm:information-overload"
+    },
+    {
+     "@id": "cm:informative-headings"
+    },
+    {
+     "@id": "cm:pyramid-principle"
+    }
+   ]
+  },
+  {
    "@id": "cm:reading-lies-from-body-language",
    "@type": "cmo:AntiPattern",
    "cmo:challengedBy": [
@@ -76382,6 +76470,76 @@
    "dcterms:title": "Comparison of readability scores for written health information across formulas using automated vs manual measures",
    "schema:url": {
     "@id": "https://www.sydneyhealthliteracylab.org.au/health-literacy-editor-publications/1-y9tp7-9mdxz-thy7z"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Canadian Health Services Research Foundation, Ottawa (copy hosted by the University of Guelph)",
+   "dcterms:title": "Reader-Friendly Writing - 1:3:25",
+   "schema:url": {
+    "@id": "https://www.uoguelph.ca/omafra_partnership/sites/uoguelph.ca.omafra_partnership/files/reader%20friendly%20writing.pdf"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Rosenbaum, S.E., Glenton, C., Wiysonge, C.S. et al., Bulletin of the World Health Organization 89(1), 54-61, 2011 (SciELO Public Health PDF)",
+   "dcterms:title": "Evidence summaries tailored to health policy-makers in low- and middle-income countries",
+   "schema:url": {
+    "@id": "https://scielosp.org/pdf/bwho/2011.v89n1/54-61/en"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "institutional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "BetterEvaluation (Fleming, F., contributor)",
+   "dcterms:title": "One-Three-Twenty Five (1:3:25) Principle",
+   "schema:url": {
+    "@id": "https://www.betterevaluation.org/methods-approaches/methods/one-three-twenty-five-1325-principle"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "institutional",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "BetterEvaluation",
+   "dcterms:title": "Reader-friendly writing - 1:3:25 (resource listing)",
+   "schema:url": {
+    "@id": "https://www.betterevaluation.org/tools-resources/reader-friendly-writing-1325"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/reader-friendly-writing-1-3-25/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "primary",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-10"
+   },
+   "dcterms:publisher": "Canadian Health Services Research Foundation; hosted by Fraser Health, British Columbia",
+   "dcterms:title": "Reader-Friendly Writing - 1:3:25 (copy distributed by Fraser Health Research and Evaluation Services)",
+   "schema:url": {
+    "@id": "https://www.fraserhealth.ca/-/media/Project/FraserHealth/FraserHealth/Health-Professionals/Research-and-Evaluation-Services/Knowledge-translation/reader_friendly_writing.pdf"
    }
   },
   {

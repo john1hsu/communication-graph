@@ -143,7 +143,6 @@ _Which written concepts have no introducedBy / introducedIn edge (who named or p
 
 | node | type |
 |---|---|
-| `cm:executive-summary` | cmo:Genre |
 | `cm:expressive-suppression` | cmo:AntiPattern |
 | `cm:gestures` | cmo:Skill |
 | `cm:group-communication` | cmo:Field |
@@ -173,8 +172,9 @@ _Which written concepts have no introducedBy / introducedIn edge (who named or p
 | `cm:mindfulness` | cmo:Technique |
 | `cm:mirroring` | cmo:Technique |
 | `cm:mixed-messages` | cmo:Barrier |
+| `cm:multicultural-team` | cmo:Context |
 
-…and 80 more.
+…and 79 more.
 
 ## Orphan articles (gap)
 
