@@ -1,13 +1,13 @@
 # Graph statistics
 
-- Articles (nodes written): **412**
-- Frontier nodes (referenced, unwritten): **1162**
-- Asserted edges: **5710** (typed + evidenced: **2220**)
-- Asserted triples: **34900**; inferred by OWL-RL: **11535**
-- Citations: **2270**
+- Articles (nodes written): **413**
+- Frontier nodes (referenced, unwritten): **1165**
+- Asserted edges: **5728** (typed + evidenced: **2226**)
+- Asserted triples: **34974**; inferred by OWL-RL: **11565**
+- Citations: **2276**
 - Self-check questions: **971**; procedures: **140**; before/after rewrites: **160**
 - Weakly connected components: **1**
-- Communities (Louvain): **11**; max k-core: **9**
+- Communities (Louvain): **13**; max k-core: **9**
 
 ## Most central nodes
 
@@ -15,34 +15,34 @@ PageRank = authority; betweenness = bridges between areas.
 
 | Node | PageRank | Betweenness | Written |
 |---|---|---|---|
-| `cm:audience-analysis` | 0.0063 | 0.0602 | yes |
-| `cm:psychological-safety` | 0.0063 | 0.0927 | yes |
-| `cm:active-listening` | 0.0061 | 0.0760 | yes |
-| `cm:bottom-line-up-front` | 0.0056 | 0.0309 | yes |
-| `cm:open-ended-questions` | 0.0045 | 0.0315 | yes |
-| `cm:plain-language` | 0.0045 | 0.0290 | yes |
-| `cm:email` | 0.0045 | 0.0291 | yes |
-| `cm:channel-selection` | 0.0040 | 0.0269 | yes |
-| `cm:defensiveness` | 0.0040 | 0.0303 | yes |
-| `cm:curse-of-knowledge` | 0.0040 | 0.0206 | yes |
-| `cm:difficult-conversation` | 0.0040 | 0.0266 | yes |
-| `cm:feedback` | 0.0039 | 0.0320 | yes |
-| `cm:illusion-of-transparency` | 0.0033 | 0.0194 | yes |
-| `cm:paraphrasing` | 0.0032 | 0.0178 | yes |
-| `cm:one-on-one-meetings` | 0.0030 | 0.0258 | yes |
+| `cm:audience-analysis` | 0.0064 | 0.0608 | yes |
+| `cm:psychological-safety` | 0.0063 | 0.0918 | yes |
+| `cm:active-listening` | 0.0061 | 0.0755 | yes |
+| `cm:bottom-line-up-front` | 0.0056 | 0.0306 | yes |
+| `cm:open-ended-questions` | 0.0046 | 0.0329 | yes |
+| `cm:plain-language` | 0.0045 | 0.0288 | yes |
+| `cm:email` | 0.0045 | 0.0289 | yes |
+| `cm:channel-selection` | 0.0041 | 0.0266 | yes |
+| `cm:curse-of-knowledge` | 0.0040 | 0.0214 | yes |
+| `cm:defensiveness` | 0.0040 | 0.0301 | yes |
+| `cm:difficult-conversation` | 0.0040 | 0.0265 | yes |
+| `cm:feedback` | 0.0039 | 0.0318 | yes |
+| `cm:illusion-of-transparency` | 0.0033 | 0.0193 | yes |
+| `cm:paraphrasing` | 0.0032 | 0.0177 | yes |
+| `cm:one-on-one-meetings` | 0.0030 | 0.0255 | yes |
 
 ## Communities
 
-1. `cm:360-degree-feedback`, `cm:aaberg-et-al-2021`, `cm:abi-esber-et-al-2022`, `cm:accusatory-you-statements`, `cm:active-listening`, `cm:adler-et-al-2016`, `cm:adriani-et-al-2024`, `cm:advice-expanding-the-communication-paradigm`, `cm:advice-giving`, `cm:advice-response-theory`, `cm:after-action-review`, `cm:aggressive-communication` …
-2. `cm:accounts-excuses-and-apologies`, `cm:allan-r-cohen`, `cm:allen-et-al-1990`, `cm:alvin-gouldner`, `cm:anderson-sullivan-1993`, `cm:apology`, `cm:aristotle`, `cm:aristotles-rhetoric`, `cm:asch-1946`, `cm:attribution-theory`, `cm:audience`, `cm:banas-rains-2010` …
-3. `cm:a-practical-guide-to-usability-testing`, `cm:abstract`, `cm:abstract-language`, `cm:accessible-communication`, `cm:active-voice`, `cm:adesope-nesbit-2012`, `cm:alan-h-monroe`, `cm:alpizar-adesope-wong-2020`, `cm:alta-gwinn-saunders`, `cm:alzayed-alzamel-2023`, `cm:ameseder-devetak-skubic-2026`, `cm:army-writing-program` …
-4. `cm:adhocracy`, `cm:alan-r-dennis`, `cm:alvin-toffler`, `cm:ask-in-person-study`, `cm:asynchronous-communication`, `cm:attention-management`, `cm:barber-santuzzi-2015`, `cm:barley-meyerson-grodal-2011`, `cm:becker-et-al-2019`, `cm:bennett-et-al-2021`, `cm:bertram-gross`, `cm:boundary-theory` …
-5. `cm:acoustic-speech-analysis-coaching`, `cm:albert-bandura`, `cm:ames-flynn-2007`, `cm:ames-wazlawek-2014`, `cm:amy-cuddy`, `cm:anderson-et-al-2014`, `cm:andrew-salter`, `cm:antonakis-fenley-liechti-2011`, `cm:anxiety-reappraisal`, `cm:arnold-goldstein`, `cm:asano-et-al-2020`, `cm:assertive-communication` …
-6. `cm:albert-mehrabian`, `cm:allen-witt-wheeless-2006`, `cm:ang-et-al-2007`, `cm:beyond-culture`, `cm:bhawuk-1998`, `cm:binetti-et-al-2016`, `cm:bodily-communication`, `cm:burgoon-1978`, `cm:cardon-2008`, `cm:chameleon-effect`, `cm:chaplin-et-al-2000`, `cm:chen-et-al-2013` …
-7. `cm:a-behavioral-theory-of-labor-negotiations`, `cm:adam-galinsky`, `cm:an-alternative-to-war-or-surrender`, `cm:anchoring-and-adjustment`, `cm:batna`, `cm:bollen-euwema-2013`, `cm:boothby-cooney-schweitzer-2023`, `cm:bowles-babcock-lai-2007`, `cm:bowles-babcock-mcginn-2005`, `cm:brett-pinkley-jackofsky-1996`, `cm:calibrated-questions`, `cm:catapano-tormala-rucker-2019` …
-8. `cm:a-mathematical-theory-of-communication`, `cm:a-transactional-model-of-communication`, `cm:acquiescence-bias`, `cm:allan-bell`, `cm:arturo-rosenblueth`, `cm:audience-design`, `cm:backchannel-responses`, `cm:bavelas-coates-johnson-2000`, `cm:behavior-purpose-and-teleology`, `cm:bell-1984`, `cm:camerer-et-al-2018`, `cm:charles-morris` …
-9. `cm:1-2-4-all`, `cm:alex-osborn`, `cm:andre-delbecq`, `cm:andrew-van-de-ven`, `cm:bernd-rohrbach`, `cm:blair-thompson-wuensch-2005`, `cm:boland-et-al-zoom-turn-taking`, `cm:bos-et-al-2004`, `cm:brainstorming`, `cm:brainwriting`, `cm:cannon-robinson-smith-lovin-2019`, `cm:cohen-et-al-2011` …
-10. `cm:arlie-russell-hochschild`, `cm:avrim-fishkind`, `cm:barsade-2002`, `cm:bartlett-et-al-2019`, `cm:berg-zlatev-2021`, `cm:bloom-2017`, `cm:butler-et-al-2003`, `cm:butler-lee-gross-2007`, `cm:calming-agitation-with-words`, `cm:cognitive-reappraisal`, `cm:cooling-off-period`, `cm:crucial-conversations` …
+1. `cm:360-degree-feedback`, `cm:abi-esber-et-al-2022`, `cm:accusatory-you-statements`, `cm:acquiescence-bias`, `cm:active-listening`, `cm:adler-et-al-2016`, `cm:adriani-et-al-2024`, `cm:advice-expanding-the-communication-paradigm`, `cm:advice-giving`, `cm:advice-response-theory`, `cm:alegria-et-al-2008`, `cm:alison-wood-brooks` …
+2. `cm:alan-h-monroe`, `cm:all-frames-are-not-created-equal`, `cm:allan-r-cohen`, `cm:allen-et-al-1990`, `cm:allen-et-al-2000`, `cm:alvin-gouldner`, `cm:anderson-sullivan-1993`, `cm:aristotle`, `cm:aristotles-rhetoric`, `cm:attention-based-view`, `cm:attribute-framing`, `cm:audience` …
+3. `cm:adhocracy`, `cm:alan-r-dennis`, `cm:albert-mehrabian`, `cm:allen-witt-wheeless-2006`, `cm:alvin-toffler`, `cm:ask-in-person-study`, `cm:asynchronous-communication`, `cm:attention-management`, `cm:barber-santuzzi-2015`, `cm:barley-meyerson-grodal-2011`, `cm:becker-et-al-2019`, `cm:bennett-et-al-2021` …
+4. `cm:a-behavioral-theory-of-labor-negotiations`, `cm:adam-galinsky`, `cm:an-alternative-to-war-or-surrender`, `cm:anchoring-and-adjustment`, `cm:batna`, `cm:bollen-euwema-2013`, `cm:boothby-cooney-schweitzer-2023`, `cm:bowles-babcock-lai-2007`, `cm:bowles-babcock-mcginn-2005`, `cm:brett-pinkley-jackofsky-1996`, `cm:calibrated-questions`, `cm:caruso-epley-bazerman-2006` …
+5. `cm:1-2-4-all`, `cm:after-action-review`, `cm:alex-osborn`, `cm:amy-edmondson`, `cm:andre-delbecq`, `cm:andrew-van-de-ven`, `cm:backchannel-responses`, `cm:bavelas-coates-johnson-2000`, `cm:bernd-rohrbach`, `cm:blair-thompson-wuensch-2005`, `cm:boland-et-al-zoom-turn-taking`, `cm:bos-et-al-2004` …
+6. `cm:allan-bell`, `cm:ang-et-al-2007`, `cm:audience-design`, `cm:bell-1984`, `cm:beyond-culture`, `cm:bhawuk-1998`, `cm:brew-cairns-2004`, `cm:camerer-et-al-2018`, `cm:cardon-2008`, `cm:charles-morris`, `cm:cingoz-ulu-lalonde-2007`, `cm:communicating-across-languages` …
+7. `cm:accessible-communication`, `cm:acoustic-speech-analysis-coaching`, `cm:adesope-nesbit-2012`, `cm:alpizar-adesope-wong-2020`, `cm:alzayed-alzamel-2023`, `cm:amy-cuddy`, `cm:anderson-et-al-2014`, `cm:antonakis-fenley-liechti-2011`, `cm:asano-et-al-2020`, `cm:assertion-evidence-slides`, `cm:astrid-klein`, `cm:bakcek-2020` …
+8. `cm:a-practical-guide-to-usability-testing`, `cm:abstract`, `cm:abstract-language`, `cm:active-voice`, `cm:alta-gwinn-saunders`, `cm:ameseder-devetak-skubic-2026`, `cm:army-writing-program`, `cm:baker-chaparro-shaikh-2005`, `cm:balling-2018`, `cm:barbara-minto`, `cm:bassin-martin-1976`, `cm:billig-2008` …
+9. `cm:aggressive-communication`, `cm:albert-bandura`, `cm:ames-flynn-2007`, `cm:ames-wazlawek-2014`, `cm:andrew-salter`, `cm:anxiety-reappraisal`, `cm:arnold-goldstein`, `cm:assertive-communication`, `cm:assertiveness`, `cm:barth-lannen-2011`, `cm:behavior-modeling-training`, `cm:behavior-therapy-techniques` …
+10. `cm:ambady-rosenthal-1992`, `cm:ambady-rosenthal-1993`, `cm:amos-tversky`, `cm:asch-1946`, `cm:aviezer-et-al-2012`, `cm:barrett-et-al-2019`, `cm:barrick-shaffer-degrassi-2009`, `cm:behavioral-adaptability`, `cm:belief-adjustment-model`, `cm:bias-blind-spot`, `cm:bond-depaulo-2006`, `cm:bruine-de-bruin-2005` …
 
 ## By type
 
@@ -50,7 +50,7 @@ PageRank = authority; betweenness = bridges between areas.
 - Barrier: 23
 - Channel: 8
 - Concept: 20
-- Context: 21
+- Context: 22
 - Disposition: 1
 - Field: 16
 - Framework: 15
@@ -77,7 +77,7 @@ PageRank = authority; betweenness = bridges between areas.
 - meetings-and-facilitation: 22
 - negotiation: 21
 - nonverbal-and-voice: 21
-- persuasion-and-influence: 21
+- persuasion-and-influence: 22
 - presenting-and-public-speaking: 21
 - questioning-and-conversation: 20
 - thinkers-and-works: 81
@@ -85,7 +85,7 @@ PageRank = authority; betweenness = bridges between areas.
 
 ## By level
 
-- intermediate: 151
+- intermediate: 152
 - introductory: 261
 
 ## By evidence status
@@ -93,7 +93,7 @@ PageRank = authority; betweenness = bridges between areas.
 - contested: 18
 - failed-replication: 1
 - historical: 71
-- mixed: 245
+- mixed: 246
 - practitioner: 39
 - robust: 14
 - theoretical: 24
@@ -107,9 +107,9 @@ PageRank = authority; betweenness = bridges between areas.
 - listening: 21
 - negotiation: 21
 - nonverbal-and-voice: 21
-- persuasion-and-influence: 21
 - presenting-and-public-speaking: 21
 - meetings-and-facilitation: 22
+- persuasion-and-influence: 22
 - executive-and-client-communication: 23
 - foundations: 23
 - barriers-and-psychology: 24

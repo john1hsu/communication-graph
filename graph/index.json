@@ -8666,6 +8666,120 @@
   ]
  },
  {
+  "id": "cm:cross-functional-collaboration",
+  "title": "Cross-functional collaboration",
+  "aliases": [
+   "cross-functional work",
+   "cross-silo collaboration",
+   "working across functions",
+   "collaborating across departments"
+  ],
+  "type": "Context",
+  "domain": "persuasion-and-influence",
+  "level": "intermediate",
+  "evidenceStatus": "mixed",
+  "file": "articles/persuasion-and-influence/cross-functional-collaboration.md",
+  "created": "2026-12-11",
+  "summary": "Working toward a shared outcome with people from other functions or departments (engineering, sales, finance, legal, operations) who bring different goals, vocabularies and incentives, report to different bosses and cannot be directed by one another, so that shared understanding and cooperation have to be built through communication rather than command.",
+  "edges": [
+   {
+    "predicate": "skos:broader",
+    "object": "cm:organizational-communication"
+   },
+   {
+    "predicate": "skos:broader",
+    "object": "cm:group-communication"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:influence-without-authority"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:want-collaboration"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:stakeholder-mapping"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:raci-matrix"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:common-ground"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:curse-of-knowledge"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:interpersonal-conflict"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:multicultural-team"
+   },
+   {
+    "predicate": "skos:related",
+    "object": "cm:open-ended-questions"
+   },
+   {
+    "predicate": "cmo:requires",
+    "object": "cm:audience-analysis"
+   },
+   {
+    "predicate": "cmo:supportedBy",
+    "object": "cm:pinto-pinto-prescott-1993",
+    "source": "s1",
+    "confidence": "high"
+   },
+   {
+    "predicate": "cmo:explainedBy",
+    "object": "cm:representational-gaps",
+    "source": "s4",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:demonstratedBy",
+    "object": "cm:bechky-2003",
+    "source": "s3",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:challengedBy",
+    "object": "cm:van-dijk-van-engen-van-knippenberg-2012",
+    "source": "s5",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:complements",
+    "object": "cm:perspective-taking",
+    "source": "s6",
+    "confidence": "medium"
+   },
+   {
+    "predicate": "cmo:complements",
+    "object": "cm:checking-understanding",
+    "source": "s6",
+    "confidence": "medium"
+   }
+  ],
+  "selfCheck": [],
+  "steps": [],
+  "example": null,
+  "source_urls": [
+   "https://ideas.repec.org/a/inm/ormnsc/v39y1993i10p1281-1297.html",
+   "https://www.pmi.org/learning/library/determinants-cross-functional-cooperation-team-performance-2076",
+   "https://ideas.repec.org/a/inm/ororsc/v14y2003i3p312-330.html",
+   "https://kilthub.cmu.edu/articles/journal_contribution/Conflict_in_Diverse_Teams_The_Problem_of_Representational_Gaps_And_the_Solution_of_Cognitive_and_Affective_Integration/6704708",
+   "https://repub.eur.nl/pub/37816/",
+   "https://www-2.rotman.utoronto.ca/insightshub/leadership-career-development/cross-silo-leadership-powerful"
+  ]
+ },
+ {
   "id": "cm:cultural-intelligence",
   "title": "Cultural intelligence",
   "aliases": [

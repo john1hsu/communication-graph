@@ -135,7 +135,7 @@ _Which pieces of communication advice are contested, mixed or failed to replicat
 | `cm:reading-lies-from-body-language` | contested | `cm:depaulo-et-al-2003` |
 | `cm:reading-lies-from-body-language` | contested | `cm:hartwig-bond-2011` |
 
-…and 264 more.
+…and 265 more.
 
 ## Concepts with no recorded origin (gap)
 
@@ -143,6 +143,7 @@ _Which written concepts have no introducedBy / introducedIn edge (who named or p
 
 | node | type |
 |---|---|
+| `cm:cross-functional-collaboration` | cmo:Context |
 | `cm:expressive-suppression` | cmo:AntiPattern |
 | `cm:gestures` | cmo:Skill |
 | `cm:group-communication` | cmo:Field |
@@ -172,9 +173,8 @@ _Which written concepts have no introducedBy / introducedIn edge (who named or p
 | `cm:mindfulness` | cmo:Technique |
 | `cm:mirroring` | cmo:Technique |
 | `cm:mixed-messages` | cmo:Barrier |
-| `cm:multicultural-team` | cmo:Context |
 
-…and 79 more.
+…and 80 more.
 
 ## Orphan articles (gap)
 

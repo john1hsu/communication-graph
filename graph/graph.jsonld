@@ -7550,6 +7550,110 @@
    ]
   },
   {
+   "@id": "cm:cross-functional-collaboration",
+   "@type": "cmo:Context",
+   "cmo:challengedBy": {
+    "@id": "cm:van-dijk-van-engen-van-knippenberg-2012"
+   },
+   "cmo:complements": [
+    {
+     "@id": "cm:checking-understanding"
+    },
+    {
+     "@id": "cm:perspective-taking"
+    }
+   ],
+   "cmo:demonstratedBy": {
+    "@id": "cm:bechky-2003"
+   },
+   "cmo:domain": "persuasion-and-influence",
+   "cmo:evidenceStatus": "mixed",
+   "cmo:explainedBy": {
+    "@id": "cm:representational-gaps"
+   },
+   "cmo:file": "articles/persuasion-and-influence/cross-functional-collaboration.md",
+   "cmo:level": "intermediate",
+   "cmo:requires": {
+    "@id": "cm:audience-analysis"
+   },
+   "cmo:supportedBy": {
+    "@id": "cm:pinto-pinto-prescott-1993"
+   },
+   "dcterms:created": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s1"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s2"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s3"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s4"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s5"
+    },
+    {
+     "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s6"
+    }
+   ],
+   "rdfs:label": "Cross-functional collaboration",
+   "skos:altLabel": [
+    "collaborating across departments",
+    "cross-functional work",
+    "cross-silo collaboration",
+    "working across functions"
+   ],
+   "skos:broader": [
+    {
+     "@id": "cm:group-communication"
+    },
+    {
+     "@id": "cm:organizational-communication"
+    }
+   ],
+   "skos:definition": "Working toward a shared outcome with people from other functions or departments (engineering, sales, finance, legal, operations) who bring different goals, vocabularies and incentives, report to different bosses and cannot be directed by one another, so that shared understanding and cooperation have to be built through communication rather than command.",
+   "skos:inScheme": {
+    "@id": "https://github.com/john1hsu/communication-graph/id/scheme/persuasion-and-influence"
+   },
+   "skos:prefLabel": "Cross-functional collaboration",
+   "skos:related": [
+    {
+     "@id": "cm:common-ground"
+    },
+    {
+     "@id": "cm:curse-of-knowledge"
+    },
+    {
+     "@id": "cm:influence-without-authority"
+    },
+    {
+     "@id": "cm:interpersonal-conflict"
+    },
+    {
+     "@id": "cm:multicultural-team"
+    },
+    {
+     "@id": "cm:open-ended-questions"
+    },
+    {
+     "@id": "cm:raci-matrix"
+    },
+    {
+     "@id": "cm:stakeholder-mapping"
+    },
+    {
+     "@id": "cm:want-collaboration"
+    }
+   ]
+  },
+  {
    "@id": "cm:cultural-intelligence",
    "@type": "cmo:Skill",
    "cmo:appliedIn": {
@@ -59012,6 +59116,90 @@
    "dcterms:title": "Expatriates-Training = Expatriates-Einsatzerfolg? Eine Metaanalyse",
    "schema:url": {
     "@id": "https://link.springer.com/article/10.1007/BF03372884"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s1",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Pinto, M. B., Pinto, J. K. & Prescott, J. E., Management Science 39(10), 1281-1297, 1993, doi:10.1287/mnsc.39.10.1281 (RePEc/IDEAS record)",
+   "dcterms:title": "Antecedents and Consequences of Project Team Cross-Functional Cooperation",
+   "schema:url": {
+    "@id": "https://ideas.repec.org/a/inm/ormnsc/v39y1993i10p1281-1297.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s2",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Pinto, M. B. & Pinto, J. K., Project Management Journal 22(2), 13-20, 1991 (Project Management Institute library)",
+   "dcterms:title": "Determinants of cross-functional cooperation in the project implementation process",
+   "schema:url": {
+    "@id": "https://www.pmi.org/learning/library/determinants-cross-functional-cooperation-team-performance-2076"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s3",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Bechky, B. A., Organization Science 14(3), 312-330, 2003, doi:10.1287/orsc.14.3.312.15162 (RePEc/IDEAS record)",
+   "dcterms:title": "Sharing Meaning Across Occupational Communities: The Transformation of Understanding on a Production Floor",
+   "schema:url": {
+    "@id": "https://ideas.repec.org/a/inm/ororsc/v14y2003i3p312-330.html"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s4",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Carnegie Mellon University, KiltHub research repository (Tepper School of Business record)",
+   "dcterms:title": "Conflict in Diverse Teams: The Problem of Representational Gaps and the Solution of Cognitive and Affective Integration",
+   "schema:url": {
+    "@id": "https://kilthub.cmu.edu/articles/journal_contribution/Conflict_in_Diverse_Teams_The_Problem_of_Representational_Gaps_And_the_Solution_of_Cognitive_and_Affective_Integration/6704708"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s5",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "peer-reviewed",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "van Dijk, H., van Engen, M. L. & van Knippenberg, D., Organizational Behavior and Human Decision Processes 119(1), 38-53, 2012, doi:10.1016/j.obhdp.2012.06.003 (Erasmus University repository)",
+   "dcterms:title": "Defying conventional wisdom: A meta-analytical examination of the differences between demographic and job-related diversity relationships with performance",
+   "schema:url": {
+    "@id": "https://repub.eur.nl/pub/37816/"
+   }
+  },
+  {
+   "@id": "https://github.com/john1hsu/communication-graph/id/source/cross-functional-collaboration/s6",
+   "@type": "cmo:Source",
+   "cmo:sourceType": "academic",
+   "dcterms:date": {
+    "@type": "xsd:date",
+    "@value": "2026-12-11"
+   },
+   "dcterms:publisher": "Casciaro, T., Edmondson, A. C. & Jang, S., Rotman Insights Hub, University of Toronto (adapted from Harvard Business Review, May-June 2019)",
+   "dcterms:title": "Cross-silo leadership: a powerful path to innovation",
+   "schema:url": {
+    "@id": "https://www-2.rotman.utoronto.ca/insightshub/leadership-career-development/cross-silo-leadership-powerful"
    }
   },
   {
